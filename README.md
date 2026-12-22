@@ -26,7 +26,7 @@ Unlike slicer-only databases (OrcaSlicer, UVtools), this database includes **eco
 Download the latest `catalog.json` (single file, all printers):
 
 ```bash
-curl -sL https://raw.githubusercontent.com/swordlab/open-3d-printer-database/main/catalog.json -o printers.json
+curl -sL https://raw.githubusercontent.com/PrintBench/open-3d-printer-database/main/catalog.json -o printers.json
 ```
 
 ### Use in your project
@@ -34,7 +34,7 @@ curl -sL https://raw.githubusercontent.com/swordlab/open-3d-printer-database/mai
 ```python
 import json, urllib.request
 
-url = "https://raw.githubusercontent.com/swordlab/open-3d-printer-database/main/catalog.json"
+url = "https://raw.githubusercontent.com/PrintBench/open-3d-printer-database/main/catalog.json"
 catalog = json.loads(urllib.request.urlopen(url).read())
 
 # Find a printer
@@ -46,7 +46,7 @@ for p in catalog:
 ### Use in JavaScript
 
 ```javascript
-const res = await fetch('https://raw.githubusercontent.com/swordlab/open-3d-printer-database/main/catalog.json');
+const res = await fetch('https://raw.githubusercontent.com/PrintBench/open-3d-printer-database/main/catalog.json');
 const catalog = await res.json();
 const bambu = catalog.filter(p => p.full_name?.includes('Bambu'));
 ```
