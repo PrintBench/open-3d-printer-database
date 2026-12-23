@@ -1,6 +1,7 @@
 {
   "manufacturer": "Nova3D",
   "model": "WHALE2",
+  "full_name": "Nova3D Whale2",
   "technology": "SLA",
   "status": "current",
   "specs": {

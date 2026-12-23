@@ -16,6 +16,7 @@ Unlike slicer-only databases (OrcaSlicer, UVtools), this database includes **eco
 | **Power consumption (W)** | ✅ | ✅ |
 | **Typical price (EUR/USD)** | ✅ | ✅ |
 | **Maintenance cost/year** | ✅ | ✅ |
+| **Maintenance schedule** | ✅ (Bambu Lab so far) | — |
 | **Heater power (W)** | ✅ | — |
 | **Typical temperatures** | ✅ | — |
 
@@ -91,14 +92,69 @@ const bambu = catalog.filter(p => p.full_name?.includes('Bambu'));
 
 3. Open a Pull Request
 
+### Add a material
+
+Create a JSON file in `materials/filaments/`, `materials/resins/` or `materials/powders/`, following [`material_schema.json`](material_schema.json).
+
 ### Update an existing printer (price drop, correction)
 
 Edit the relevant JSON file and submit a PR with a note explaining the change.
 
+### Maintenance schedules
+
+`maintenance` holds the manufacturer's recommended upkeep as structured tasks, so an app can remind people what is due and show them how to do it. The full definition is in [`schema.json`](schema.json).
+
+```json
+"maintenance": {
+  "source": {
+    "publisher": "Bambu Lab",
+    "url": "https://wiki.bambulab.com/en/p2s/maintenance/period-maintenance",
+    "updated_on": "2026-12-07",
+    "checked_on": "2026-12-23"
+  },
+  "tasks": [
+    {
+      "id": "filament-cutter-check",
+      "name": "Check the filament cutter blade",
+      "category": "extruder",
+      "component": "filament-cutter",
+      "actions": ["inspect", "replace"],
+      "intervals": [
+        { "every": 8, "every_max": 12, "unit": "spool", "condition": { "filament": "standard" } },
+        { "every": 4, "every_max": 10, "unit": "spool", "condition": { "filament": "abrasive" } }
+      ],
+      "triggers": [
+        { "type": "symptom", "description": "Filament is not cut cleanly" }
+      ],
+      "power": "off",
+      "tools": ["hex-key"],
+      "supplies": ["filament-cutter-blade"],
+      "instructions": ["Check the blade for dullness or chips.", "Fit a new blade if it is dull or damaged."]
+    }
+  ]
+}
+```
+
+- **Intervals:** a task is due when the first interval that applies has elapsed. An interval without a `condition` always applies.
+- **Triggers:** reasons to do the task whatever the interval says, such as wear or a printer alert. A `periodic` trigger means the manufacturer says "regularly" without giving a figure. Do not invent one.
+- **Task ids:** keep them stable, because apps may store completion history against them.
+- **Instructions:** write them in your own words. Manufacturer guides are copyrighted, so do not paste their text.
+
 ### Validate your contribution
 
 ```bash
+pip install jsonschema
 python3 scripts/validate.py printers/fdm/bambu-lab/x1-carbon.json
+```
+
+Leave out the path to check every file and look for duplicates.
+
+### Catalogs are generated
+
+Do not edit `catalog.json` or `materials_catalog.json`. They are built from `printers/` and `materials/`, and GitHub Actions rebuilds and commits them after each merge to `main`. To see the result locally:
+
+```bash
+python3 scripts/build_catalogs.py
 ```
 
 ## Used by
@@ -107,23 +163,23 @@ python3 scripts/validate.py printers/fdm/bambu-lab/x1-carbon.json
 
 ## Stats
 
-- **357 printers** (163 FDM + 194 SLA) from 59 manufacturers
-- **517 materials** (filaments + resins) from 57 brands
+- **349 printers** (167 FDM + 176 SLA + 6 SLS) from 59 manufacturers
+- **517 materials** (filaments, resins and powders) from 57 brands
 - Updated regularly by the community
 
 ## Materials catalog (NEW)
 
-Download `materials_catalog.json` — 517 filaments and resins with density, price, and temperature data:
+Download `materials_catalog.json` — 517 filaments, resins and powders with density, price, and temperature data:
 
 ```bash
-curl -sL https://raw.githubusercontent.com/swordlab/open-3d-printer-database/main/materials_catalog.json -o materials.json
+curl -sL https://raw.githubusercontent.com/PrintBench/open-3d-printer-database/main/materials_catalog.json -o materials.json
 ```
 
 Brands included: 3DJake, Amazon Basics, Anycubic, AzureFilm, Bambu Lab, COEX 3D, Creality, Deeple, Elegoo, Eolas Prints, Eryone, eSUN, FDplast, FlashForge, ICE Filaments, Inslogic, JAYO, Overture, Polymaker, Prusa, Rat Rig, RBD, Recreus, Siraya Tech, Smartfil, Sting3D, Sunlu, Tianse, Tinmorry, Yxpolyer, and more.
 
 ## License
 
-- **Data files** (`printers/`, `catalog.json`): [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — free to use, share, and adapt with attribution.
+- **Data files** (`printers/`, `materials/`, `catalog.json`, `materials_catalog.json`): [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — free to use, share, and adapt with attribution.
 - **Scripts** (`scripts/`): MIT License
 
 ## Credits

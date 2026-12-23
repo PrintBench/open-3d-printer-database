@@ -1,0 +1,20 @@
+{
+  "brand": "Sinterit",
+  "product": "PA12 Onyx",
+  "type": "PA12",
+  "technology": "SLS",
+  "specs": {
+    "diameter_mm": null,
+    "density_g_cm3": 1.05,
+    "nozzle_temp_min": null,
+    "nozzle_temp_max": null,
+    "bed_temp_min": null,
+    "bed_temp_max": null,
+    "ease_of_print": "medium",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 85
+  },
+  "contributed_by": "swordlab"
+}

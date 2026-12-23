@@ -1,6 +1,7 @@
 {
   "manufacturer": "Voron Design",
   "model": "Trident 250",
+  "full_name": "Voron Trident 250",
   "technology": "FDM",
   "status": "current",
   "specs": {

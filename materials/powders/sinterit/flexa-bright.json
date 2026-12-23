@@ -1,0 +1,20 @@
+{
+  "brand": "Sinterit",
+  "product": "Flexa Bright",
+  "type": "TPU",
+  "technology": "SLS",
+  "specs": {
+    "diameter_mm": null,
+    "density_g_cm3": 0.92,
+    "nozzle_temp_min": null,
+    "nozzle_temp_max": null,
+    "bed_temp_min": null,
+    "bed_temp_max": null,
+    "ease_of_print": "medium",
+    "strength": "medium"
+  },
+  "cost": {
+    "typical_price_eur_kg": 120
+  },
+  "contributed_by": "swordlab"
+}

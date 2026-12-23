@@ -1,0 +1,20 @@
+{
+  "brand": "Bambu Lab",
+  "product": "Support for PA/PET",
+  "type": "Support",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.14,
+    "nozzle_temp_min": 270,
+    "nozzle_temp_max": 290,
+    "bed_temp_min": 80,
+    "bed_temp_max": 110,
+    "ease_of_print": "medium",
+    "strength": "support"
+  },
+  "cost": {
+    "typical_price_eur_kg": 73.6
+  },
+  "contributed_by": "swordlab"
+}

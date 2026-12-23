@@ -1,0 +1,13 @@
+{
+  "brand": "Sovol",
+  "product": "PLA-CF",
+  "type": "PLA-CF",
+  "technology": "FDM",
+  "specs": {
+    "density_g_cm3": 1.28
+  },
+  "cost": {
+    "typical_price_per_kg": 24.99
+  },
+  "contributed_by": "swordlab"
+}

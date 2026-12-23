@@ -1,0 +1,20 @@
+{
+  "brand": "Nanovia",
+  "product": "TPU 70D",
+  "type": "TPU",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.16,
+    "nozzle_temp_min": 220,
+    "nozzle_temp_max": 240,
+    "bed_temp_min": 50,
+    "bed_temp_max": 70,
+    "ease_of_print": "medium",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 65
+  },
+  "contributed_by": "swordlab"
+}

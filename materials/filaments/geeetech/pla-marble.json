@@ -1,0 +1,20 @@
+{
+  "brand": "Geeetech",
+  "product": "PLA Marble",
+  "type": "PLA",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.4,
+    "nozzle_temp_min": 200,
+    "nozzle_temp_max": 230,
+    "bed_temp_min": 50,
+    "bed_temp_max": 60,
+    "ease_of_print": "mid",
+    "strength": "mid"
+  },
+  "cost": {
+    "typical_price_eur_kg": 22
+  },
+  "contributed_by": "swordlab"
+}

@@ -1,6 +1,7 @@
 {
   "manufacturer": "Anycubic",
   "model": "PHOTON P1 MAX",
+  "full_name": "Anycubic Photon P1 Max",
   "technology": "SLA",
   "status": "current",
   "specs": {

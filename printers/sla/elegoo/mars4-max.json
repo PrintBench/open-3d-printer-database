@@ -1,6 +1,7 @@
 {
   "manufacturer": "Elegoo",
   "model": "MARS4 MAX",
+  "full_name": "Elegoo Mars 4 Max",
   "technology": "SLA",
   "status": "current",
   "specs": {

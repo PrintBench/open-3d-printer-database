@@ -1,0 +1,20 @@
+{
+  "brand": "Polymaker",
+  "product": "PolyDissolve S1",
+  "type": "PVA",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.13,
+    "nozzle_temp_min": 190,
+    "nozzle_temp_max": 210,
+    "bed_temp_min": 25,
+    "bed_temp_max": 60,
+    "ease_of_print": "medium",
+    "strength": "support"
+  },
+  "cost": {
+    "typical_price_eur_kg": 55
+  },
+  "contributed_by": "swordlab"
+}

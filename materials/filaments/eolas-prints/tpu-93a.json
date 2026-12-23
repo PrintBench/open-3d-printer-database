@@ -1,0 +1,20 @@
+{
+  "brand": "Eolas Prints",
+  "product": "TPU 93A",
+  "type": "TPU",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.21,
+    "nozzle_temp_min": 195,
+    "nozzle_temp_max": 235,
+    "bed_temp_min": 0,
+    "bed_temp_max": 60,
+    "ease_of_print": "low",
+    "strength": "medium"
+  },
+  "cost": {
+    "typical_price_eur_kg": 35
+  },
+  "contributed_by": "swordlab"
+}

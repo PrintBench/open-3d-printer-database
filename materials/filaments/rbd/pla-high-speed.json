@@ -1,0 +1,20 @@
+{
+  "brand": "RBD",
+  "product": "PLA High Speed",
+  "type": "PLA",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.24,
+    "nozzle_temp_min": 195,
+    "nozzle_temp_max": 220,
+    "bed_temp_min": 50,
+    "bed_temp_max": 60,
+    "ease_of_print": "high",
+    "strength": "medium"
+  },
+  "cost": {
+    "typical_price_eur_kg": 15
+  },
+  "contributed_by": "swordlab"
+}

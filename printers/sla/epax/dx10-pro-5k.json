@@ -1,0 +1,23 @@
+{
+  "manufacturer": "Epax",
+  "model": "DX10 Pro 5K",
+  "full_name": "EPAX DX10 Pro 5K",
+  "technology": "SLA",
+  "status": "current",
+  "specs": {
+    "build_volume_mm": {
+      "x": 221.4,
+      "y": 129.6,
+      "z": 120.0
+    },
+    "build_volume_cm3": 3443.2,
+    "resolution_x": 4920,
+    "resolution_y": 2880,
+    "pixel_size_um": 45.0
+  },
+  "cost": {},
+  "sources": [
+    "UVtools (github.com/sn4k3/UVtools)"
+  ],
+  "contributed_by": "swordlab"
+}

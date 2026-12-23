@@ -1,0 +1,13 @@
+{
+  "brand": "Sovol",
+  "product": "PETG Gradient",
+  "type": "PETG",
+  "technology": "FDM",
+  "specs": {
+    "density_g_cm3": 1.27
+  },
+  "cost": {
+    "typical_price_per_kg": 19.99
+  },
+  "contributed_by": "swordlab"
+}

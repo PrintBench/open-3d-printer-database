@@ -1,0 +1,20 @@
+{
+  "brand": "Siraya Tech",
+  "product": "Fibreheart PET-CF",
+  "type": "PET-CF",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.35,
+    "nozzle_temp_min": 280,
+    "nozzle_temp_max": 320,
+    "bed_temp_min": 100,
+    "bed_temp_max": 110,
+    "ease_of_print": "low",
+    "strength": "very-high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 32
+  },
+  "contributed_by": "swordlab"
+}

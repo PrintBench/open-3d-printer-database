@@ -1,0 +1,23 @@
+{
+  "manufacturer": "Creality",
+  "model": "K1 Max",
+  "technology": "FDM",
+  "status": "current",
+  "specs": {
+    "build_volume_cm3": 27000,
+    "power_w": 450,
+    "heater_power_w": 320
+  },
+  "cost": {
+    "typical_price_eur": 599,
+    "maintenance_eur_year": 80
+  },
+  "sources": [
+    "stimalo overlay (community)"
+  ],
+  "temperatures": {
+    "typical_bed_temp": 65,
+    "typical_nozzle_temp": 230
+  },
+  "contributed_by": "swordlab"
+}

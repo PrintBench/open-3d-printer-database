@@ -1,6 +1,7 @@
 {
   "manufacturer": "Anycubic",
   "model": "PHOTON MONO SQ",
+  "full_name": "Anycubic Photon Mono SQ",
   "technology": "SLA",
   "status": "current",
   "specs": {

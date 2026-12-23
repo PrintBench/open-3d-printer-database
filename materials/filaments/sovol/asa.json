@@ -1,0 +1,13 @@
+{
+  "brand": "Sovol",
+  "product": "ASA",
+  "type": "ASA",
+  "technology": "FDM",
+  "specs": {
+    "density_g_cm3": 1.07
+  },
+  "cost": {
+    "typical_price_per_kg": 18.99
+  },
+  "contributed_by": "swordlab"
+}

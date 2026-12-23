@@ -1,0 +1,20 @@
+{
+  "brand": "eSUN",
+  "product": "ePA Nylon",
+  "type": "PA",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.14,
+    "nozzle_temp_min": 240,
+    "nozzle_temp_max": 270,
+    "bed_temp_min": 70,
+    "bed_temp_max": 90,
+    "ease_of_print": "low",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 35
+  },
+  "contributed_by": "swordlab"
+}

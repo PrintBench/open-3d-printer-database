@@ -1,0 +1,20 @@
+{
+  "brand": "Siraya Tech",
+  "product": "Fibreheart ABS-CF Core",
+  "type": "ABS-CF",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.12,
+    "nozzle_temp_min": 250,
+    "nozzle_temp_max": 280,
+    "bed_temp_min": 100,
+    "bed_temp_max": 110,
+    "ease_of_print": "low",
+    "strength": "very-high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 35
+  },
+  "contributed_by": "swordlab"
+}

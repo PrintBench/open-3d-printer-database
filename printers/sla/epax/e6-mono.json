@@ -1,6 +1,7 @@
 {
   "manufacturer": "Epax",
   "model": "E6 Mono",
+  "full_name": "EPAX E6 Mono",
   "technology": "SLA",
   "status": "current",
   "specs": {

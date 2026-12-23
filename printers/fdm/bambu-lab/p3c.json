@@ -1,0 +1,436 @@
+{
+  "manufacturer": "Bambu Lab",
+  "model": "P3C",
+  "technology": "FDM",
+  "status": "current",
+  "specs": {
+    "build_volume_mm": {
+      "x": 256,
+      "y": 256,
+      "z": 260
+    }
+  },
+  "cost": {
+    "typical_price_usd": 1149
+  },
+  "sources": [
+    "https://3dprintingindustry.com/news/bambu-lab-p3c-technical-specifications-and-pricing-257229/"
+  ],
+  "maintenance": {
+    "source": {
+      "publisher": "Bambu Lab",
+      "url": "https://wiki.bambulab.com/en/p3c/maintenance/periodic-maintenance",
+      "updated_on": "2026-12-07",
+      "checked_on": "2026-12-23"
+    },
+    "tasks": [
+      {
+        "id": "x-axis-lubricate",
+        "name": "Clean and oil the X-axis linear rails",
+        "category": "motion",
+        "component": "x-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "printer_alert",
+            "description": "The printer monitors the axes and asks for cleaning and lubrication"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "cleaning-wipes"
+        ],
+        "instructions": [
+          "Wipe the rails to remove old oil, dust and debris.",
+          "Apply single drops of oil at intervals along the rails.",
+          "Move the toolhead back and forth to spread the oil.",
+          "Wipe off any excess."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/p3c/maintenance/lubricate-x-y-z-axis"
+      },
+      {
+        "id": "y-axis-lubricate",
+        "name": "Clean and oil the Y-axis linear rails",
+        "category": "motion",
+        "component": "y-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "printer_alert",
+            "description": "The printer monitors the axes and asks for cleaning and lubrication"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "cleaning-wipes"
+        ],
+        "instructions": [
+          "Wipe the rails to remove old oil, dust and debris.",
+          "Apply single drops of oil at intervals along the rails.",
+          "Move the toolhead back and forth to spread the oil.",
+          "Wipe off any excess."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/p3c/maintenance/lubricate-x-y-z-axis"
+      },
+      {
+        "id": "z-axis-lubricate",
+        "name": "Clean and lubricate the Z axis",
+        "category": "motion",
+        "component": "z-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "printer_alert",
+            "description": "The printer monitors the axes and asks for cleaning and lubrication"
+          }
+        ],
+        "power": "both",
+        "supplies": [
+          "lubricating-oil",
+          "lubricating-grease",
+          "cleaning-wipes"
+        ],
+        "instructions": [
+          "Wipe old grease, dust and debris off the lead screws.",
+          "Apply a little grease at intervals along each lead screw.",
+          "Wipe the linear rods and apply a little oil to them.",
+          "Run the vibration compensation calibration to spread the lubricant."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/p3c/maintenance/lubricate-x-y-z-axis"
+      },
+      {
+        "id": "flexfeed-lubricate",
+        "name": "Grease the FlexFeed (pitch change) assembly",
+        "category": "extruder",
+        "component": "flexfeed-assembly",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Lubricate regularly; no interval is given"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key",
+          "toolhead-motor-release-socket"
+        ],
+        "supplies": [
+          "toolhead-grease"
+        ],
+        "instructions": [
+          "Lower the bed and raise the gantry, then remove the left front cover of the toolhead.",
+          "Check for foreign objects and put a little toolhead grease on the side of the cam.",
+          "Turn the cam with the motor release socket on an H2.0 hex key until it is evenly greased."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/h3c/maintenance/replace-toolhead-front-cover"
+      },
+      {
+        "id": "toollock-lubricate",
+        "name": "Clean and grease the ToolLock assembly",
+        "category": "hotend",
+        "component": "toollock-assembly",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Lubricate regularly; no interval is given"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key",
+          "toolhead-motor-release-socket"
+        ],
+        "supplies": [
+          "toolhead-grease",
+          "cleaning-wipes"
+        ],
+        "instructions": [
+          "Remove the limit screw of the locking pin.",
+          "Turn the locking motor with the socket until the pin can be removed.",
+          "Wipe the pin and grease its gear and sloped surfaces.",
+          "Refit the pin and limit screw, then turn the motor back and forth to spread the grease."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/h3c/maintenance/replace-toolhead-front-cover"
+      },
+      {
+        "id": "extruder-wheel-clean",
+        "name": "Clean the extruder wheel",
+        "category": "extruder",
+        "component": "extruder-wheel",
+        "actions": [
+          "inspect",
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "Filament debris is visible on the wheel"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "brush"
+        ],
+        "instructions": [
+          "Check the wheel for filament debris and brush it clean."
+        ]
+      },
+      {
+        "id": "hotend-clean",
+        "name": "Clean the hotends",
+        "category": "hotend",
+        "component": "hotends",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "Filament residue is visible on the hotend"
+          }
+        ],
+        "power": "on",
+        "tools": [
+          "nozzle-cleaning-sponge"
+        ],
+        "instructions": [
+          "Fetch the hotend from the screen.",
+          "Heat it above the softening temperature of its filament.",
+          "Wipe it with the nozzle cleaning sponge."
+        ],
+        "warnings": [
+          "The nozzle and heater block are hot enough to burn. Wear heat-resistant gloves."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/general/nozzle-cleaning-sponge"
+      },
+      {
+        "id": "swaptek-rack-lubricate",
+        "name": "Clean and oil the Swaptek rack bearings",
+        "category": "hotend",
+        "component": "swaptek-rack",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Lubricate regularly; no interval is given"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "paper-towel"
+        ],
+        "instructions": [
+          "Wipe both ends of the rack with a clean paper towel.",
+          "Put a drop of oil on the bearings at each side.",
+          "Move the rack up and down to spread the oil."
+        ]
+      },
+      {
+        "id": "live-view-camera-clean",
+        "name": "Clean the live view camera",
+        "category": "sensors",
+        "component": "live-view-camera",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "cleaning-wipes"
+        ],
+        "instructions": [
+          "Gently wipe the lens with a cleaning wipe."
+        ]
+      },
+      {
+        "id": "birdseye-camera-clean",
+        "name": "Clean the BirdsEye camera",
+        "category": "sensors",
+        "component": "birdseye-camera",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "requires": [
+          "birdseye-camera"
+        ],
+        "power": "off",
+        "supplies": [
+          "cleaning-wipes"
+        ],
+        "instructions": [
+          "Gently wipe the lens with a cleaning wipe."
+        ]
+      },
+      {
+        "id": "filter-replace",
+        "name": "Replace the air filter",
+        "category": "filtration",
+        "component": "air-filter",
+        "actions": [
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 1440,
+            "unit": "print_hour"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "tweezers"
+        ],
+        "supplies": [
+          "air-filter"
+        ],
+        "instructions": [
+          "Prise open the filter cover with tweezers.",
+          "Pull the filter out by the tabs on both sides.",
+          "Fit the new filter with the pull tabs facing outwards.",
+          "Engage the cover on the left and press it shut."
+        ]
+      },
+      {
+        "id": "part-cooling-fan-clean",
+        "name": "Clean the part cooling fan",
+        "category": "cooling",
+        "component": "part-cooling-fan",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "phillips-screwdriver",
+          "brush"
+        ],
+        "instructions": [
+          "Remove the four screws holding the fan.",
+          "Insert a screwdriver into the air outlet and gently prise the fan out.",
+          "Brush dust and debris out of the fan."
+        ],
+        "warnings": [
+          "Do not pull on the fan cables."
+        ]
+      },
+      {
+        "id": "hotend-fan-clean",
+        "name": "Clean the hotend cooling fan",
+        "category": "cooling",
+        "component": "hotend-fan",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "brush"
+        ],
+        "instructions": [
+          "Gently brush the dust off the blades."
+        ]
+      },
+      {
+        "id": "rear-airflow-fan-clean",
+        "name": "Clean the rear airflow fan",
+        "category": "cooling",
+        "component": "rear-airflow-assembly",
+        "actions": [
+          "inspect",
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "Dust has built up on the fan blades"
+          },
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "brush",
+          "tweezers"
+        ],
+        "instructions": [
+          "Take out the air filter.",
+          "Check the blades and brush off any dust.",
+          "Refit the filter and its cover."
+        ]
+      },
+      {
+        "id": "ptfe-tube-straighten",
+        "name": "Straighten or replace deformed PTFE tubes",
+        "category": "filament_path",
+        "component": "ptfe-tubes",
+        "actions": [
+          "inspect",
+          "repair",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "A tube has deformed, usually after long periods at high chamber temperature"
+          }
+        ],
+        "power": "both",
+        "supplies": [
+          "ptfe-tube"
+        ],
+        "instructions": [
+          "Print the straightening tool in PETG.",
+          "Remove the deformed tube and secure it in the tool.",
+          "Place it on the bed at 65 °C for about 30 minutes, longer if badly bent.",
+          "Replace the tube if it will not straighten."
+        ]
+      }
+    ]
+  },
+  "contributed_by": "rich-howell"
+}

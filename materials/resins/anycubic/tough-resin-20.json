@@ -1,0 +1,15 @@
+{
+  "brand": "Anycubic",
+  "product": "Tough Resin 2.0",
+  "type": "Tough",
+  "technology": "SLA",
+  "specs": {
+    "density_g_cm3": 1.12,
+    "ease_of_print": "medium",
+    "strength": "very high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 36.79
+  },
+  "contributed_by": "swordlab"
+}

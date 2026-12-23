@@ -1,0 +1,13 @@
+{
+  "brand": "Elegoo",
+  "product": "Rapid PLA+",
+  "type": "PLA+",
+  "technology": "FDM",
+  "specs": {
+    "density_g_cm3": 1.3
+  },
+  "cost": {
+    "typical_price_per_kg": 15.99
+  },
+  "contributed_by": "swordlab"
+}

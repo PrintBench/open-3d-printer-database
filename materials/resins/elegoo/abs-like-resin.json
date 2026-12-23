@@ -9,7 +9,8 @@
     "strength": "high"
   },
   "cost": {
-    "typical_price_eur_kg": 30
+    "typical_price_eur_kg": 30,
+    "typical_price_per_kg": 32
   },
   "contributed_by": "swordlab"
 }

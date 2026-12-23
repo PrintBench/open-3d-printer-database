@@ -1,18 +1,19 @@
 {
   "manufacturer": "Concepts3D",
   "model": "ATHENA 12K",
+  "full_name": "Concepts3D Athena 12K",
   "technology": "SLA",
   "status": "current",
   "specs": {
     "build_volume_mm": {
       "x": 218.9,
-      "y": 123.1,
+      "y": 122.9,
       "z": 245.0
     },
-    "build_volume_cm3": 6602.4,
-    "resolution_x": 7680,
-    "resolution_y": 4320,
-    "pixel_size_um": 28.5
+    "build_volume_cm3": 6589.5,
+    "resolution_x": 11520,
+    "resolution_y": 5120,
+    "pixel_size_um": 19.0
   },
   "cost": {},
   "sources": [

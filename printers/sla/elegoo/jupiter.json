@@ -1,6 +1,7 @@
 {
   "manufacturer": "Elegoo",
   "model": "JUPITER",
+  "full_name": "Elegoo Jupiter",
   "technology": "SLA",
   "status": "current",
   "specs": {

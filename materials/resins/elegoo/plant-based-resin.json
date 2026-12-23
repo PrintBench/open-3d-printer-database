@@ -4,12 +4,13 @@
   "type": "plant-based",
   "technology": "SLA",
   "specs": {
-    "density_g_cm3": 1.08,
+    "density_g_cm3": 1.1,
     "ease_of_print": "high",
     "strength": "medium"
   },
   "cost": {
-    "typical_price_eur_kg": 35
+    "typical_price_eur_kg": 35,
+    "typical_price_per_kg": 35
   },
   "contributed_by": "swordlab"
 }

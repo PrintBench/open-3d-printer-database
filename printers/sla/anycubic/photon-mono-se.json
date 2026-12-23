@@ -1,6 +1,7 @@
 {
   "manufacturer": "Anycubic",
   "model": "PHOTON MONO SE",
+  "full_name": "Anycubic Photon Mono SE",
   "technology": "SLA",
   "status": "current",
   "specs": {

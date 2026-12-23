@@ -1,6 +1,7 @@
 {
   "manufacturer": "Anycubic",
   "model": "PHOTON MONO 4K",
+  "full_name": "Anycubic Photon Mono 4K",
   "technology": "SLA",
   "status": "current",
   "specs": {

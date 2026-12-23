@@ -1,0 +1,13 @@
+{
+  "brand": "Elegoo",
+  "product": "PLA Pro",
+  "type": "PLA",
+  "technology": "FDM",
+  "specs": {
+    "density_g_cm3": 1.24
+  },
+  "cost": {
+    "typical_price_per_kg": 16.99
+  },
+  "contributed_by": "swordlab"
+}

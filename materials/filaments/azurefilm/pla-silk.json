@@ -1,0 +1,20 @@
+{
+  "brand": "AzureFilm",
+  "product": "PLA Silk",
+  "type": "PLA",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.24,
+    "nozzle_temp_min": 220,
+    "nozzle_temp_max": 240,
+    "bed_temp_min": 60,
+    "bed_temp_max": 80,
+    "ease_of_print": "high",
+    "strength": "medium"
+  },
+  "cost": {
+    "typical_price_eur_kg": 22
+  },
+  "contributed_by": "swordlab"
+}

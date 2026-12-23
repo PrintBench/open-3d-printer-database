@@ -1,6 +1,7 @@
 {
   "manufacturer": "Annex Engineering",
   "model": "K3",
+  "full_name": "Annex K3",
   "technology": "FDM",
   "status": "current",
   "specs": {

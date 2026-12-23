@@ -1,0 +1,20 @@
+{
+  "brand": "Bambu Lab",
+  "product": "TPU 85A",
+  "type": "TPU",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.21,
+    "nozzle_temp_min": 210,
+    "nozzle_temp_max": 230,
+    "bed_temp_min": 30,
+    "bed_temp_max": 35,
+    "ease_of_print": "low",
+    "strength": "very flexible"
+  },
+  "cost": {
+    "typical_price_eur_kg": 41.4
+  },
+  "contributed_by": "swordlab"
+}

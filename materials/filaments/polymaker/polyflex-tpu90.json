@@ -1,0 +1,20 @@
+{
+  "brand": "Polymaker",
+  "product": "PolyFlex TPU90",
+  "type": "TPU",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.12,
+    "nozzle_temp_min": 200,
+    "nozzle_temp_max": 220,
+    "bed_temp_min": 25,
+    "bed_temp_max": 50,
+    "ease_of_print": "low",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 35
+  },
+  "contributed_by": "swordlab"
+}

@@ -1,0 +1,20 @@
+{
+  "brand": "Geeetech",
+  "product": "TPU 95A",
+  "type": "TPU",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.2,
+    "nozzle_temp_min": 200,
+    "nozzle_temp_max": 230,
+    "bed_temp_min": 50,
+    "bed_temp_max": 65,
+    "ease_of_print": "low",
+    "strength": "mid"
+  },
+  "cost": {
+    "typical_price_eur_kg": 20
+  },
+  "contributed_by": "swordlab"
+}

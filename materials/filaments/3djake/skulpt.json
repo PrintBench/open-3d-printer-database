@@ -1,0 +1,20 @@
+{
+  "brand": "3DJake",
+  "product": "SKULPT",
+  "type": "PCL",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.15,
+    "nozzle_temp_min": 90,
+    "nozzle_temp_max": 130,
+    "bed_temp_min": 0,
+    "bed_temp_max": 0,
+    "ease_of_print": "medium",
+    "strength": "low"
+  },
+  "cost": {
+    "typical_price_eur_kg": 21
+  },
+  "contributed_by": "swordlab"
+}

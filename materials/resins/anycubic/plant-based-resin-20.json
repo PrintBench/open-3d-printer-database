@@ -1,0 +1,15 @@
+{
+  "brand": "Anycubic",
+  "product": "Plant-Based Resin 2.0",
+  "type": "Plant-Based",
+  "technology": "SLA",
+  "specs": {
+    "density_g_cm3": 1.1,
+    "ease_of_print": "high",
+    "strength": "medium"
+  },
+  "cost": {
+    "typical_price_eur_kg": 22.99
+  },
+  "contributed_by": "swordlab"
+}

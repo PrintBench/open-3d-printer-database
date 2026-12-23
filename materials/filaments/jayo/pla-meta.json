@@ -1,0 +1,20 @@
+{
+  "brand": "JAYO",
+  "product": "PLA Meta",
+  "type": "PLA",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.24,
+    "nozzle_temp_min": 190,
+    "nozzle_temp_max": 230,
+    "bed_temp_min": 45,
+    "bed_temp_max": 65,
+    "ease_of_print": "high",
+    "strength": "medium-high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 16
+  },
+  "contributed_by": "swordlab"
+}

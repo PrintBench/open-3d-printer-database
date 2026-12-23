@@ -1,6 +1,7 @@
 {
   "manufacturer": "Anycubic",
   "model": "PHOTON M3 PLUS",
+  "full_name": "Anycubic Photon M3 Plus",
   "technology": "SLA",
   "status": "current",
   "specs": {

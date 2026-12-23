@@ -1,0 +1,20 @@
+{
+  "brand": "Eryone",
+  "product": "PETG-CF",
+  "type": "PETG",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.35,
+    "nozzle_temp_min": 240,
+    "nozzle_temp_max": 260,
+    "bed_temp_min": 80,
+    "bed_temp_max": 90,
+    "ease_of_print": "low",
+    "strength": "very_high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 28
+  },
+  "contributed_by": "swordlab"
+}

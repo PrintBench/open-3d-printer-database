@@ -1,0 +1,15 @@
+{
+  "brand": "Anycubic",
+  "product": "Water-Wash Resin 2.0",
+  "type": "Water-Washable",
+  "technology": "SLA",
+  "specs": {
+    "density_g_cm3": 1.1,
+    "ease_of_print": "very high",
+    "strength": "medium"
+  },
+  "cost": {
+    "typical_price_eur_kg": 23.91
+  },
+  "contributed_by": "swordlab"
+}

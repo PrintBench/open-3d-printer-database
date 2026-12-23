@@ -1,0 +1,21 @@
+{
+  "brand": "Snapmaker",
+  "product": "PETG HF",
+  "type": "PETG",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.27,
+    "nozzle_temp_min": 230,
+    "nozzle_temp_max": 260,
+    "bed_temp_min": 70,
+    "bed_temp_max": 80,
+    "ease_of_print": "medium",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 22.99
+  },
+  "url": "https://eu.snapmaker.com/collections/3d-printer-filament/products/petg-hf-filament",
+  "contributed_by": "swordlab"
+}

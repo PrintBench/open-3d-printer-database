@@ -1,6 +1,7 @@
 {
   "manufacturer": "Anycubic",
   "model": "PHOTON ZERO",
+  "full_name": "Anycubic Photon Zero",
   "technology": "SLA",
   "status": "current",
   "specs": {

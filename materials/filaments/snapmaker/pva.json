@@ -1,0 +1,21 @@
+{
+  "brand": "Snapmaker",
+  "product": "PVA",
+  "type": "PVA",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.23,
+    "nozzle_temp_min": 195,
+    "nozzle_temp_max": 220,
+    "bed_temp_min": 50,
+    "bed_temp_max": 60,
+    "ease_of_print": "medium",
+    "strength": "support"
+  },
+  "cost": {
+    "typical_price_eur_kg": 39.99
+  },
+  "url": "https://eu.snapmaker.com/collections/3d-printer-filament/products/pva-filament-500g",
+  "contributed_by": "swordlab"
+}

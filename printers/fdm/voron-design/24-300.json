@@ -1,6 +1,7 @@
 {
   "manufacturer": "Voron Design",
   "model": "2.4 300",
+  "full_name": "Voron 2.4 300",
   "technology": "FDM",
   "status": "current",
   "specs": {
