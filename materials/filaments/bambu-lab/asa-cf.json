@@ -1,0 +1,20 @@
+{
+  "brand": "Bambu Lab",
+  "product": "ASA-CF",
+  "type": "ASA-CF",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.1,
+    "nozzle_temp_min": 250,
+    "nozzle_temp_max": 280,
+    "bed_temp_min": 90,
+    "bed_temp_max": 100,
+    "ease_of_print": "low",
+    "strength": "very high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 34.04
+  },
+  "contributed_by": "swordlab"
+}

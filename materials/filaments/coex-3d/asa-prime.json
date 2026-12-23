@@ -1,0 +1,20 @@
+{
+  "brand": "COEX 3D",
+  "product": "ASA Prime",
+  "type": "ASA",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.07,
+    "nozzle_temp_min": 235,
+    "nozzle_temp_max": 245,
+    "bed_temp_min": 80,
+    "bed_temp_max": 100,
+    "ease_of_print": "low",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 32
+  },
+  "contributed_by": "swordlab"
+}

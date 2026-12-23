@@ -1,0 +1,15 @@
+{
+  "brand": "Anycubic",
+  "product": "Standard Resin V2",
+  "type": "Standard",
+  "technology": "SLA",
+  "specs": {
+    "density_g_cm3": 1.1,
+    "ease_of_print": "high",
+    "strength": "medium"
+  },
+  "cost": {
+    "typical_price_eur_kg": 22.07
+  },
+  "contributed_by": "swordlab"
+}

@@ -1,6 +1,7 @@
 {
   "manufacturer": "Flashforge",
   "model": "HUNTER",
+  "full_name": "FlashForge Hunter",
   "technology": "SLA",
   "status": "current",
   "specs": {

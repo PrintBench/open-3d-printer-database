@@ -1,0 +1,20 @@
+{
+  "brand": "eSUN",
+  "product": "ePVA",
+  "type": "PVA",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.23,
+    "nozzle_temp_min": 185,
+    "nozzle_temp_max": 210,
+    "bed_temp_min": 45,
+    "bed_temp_max": 60,
+    "ease_of_print": "medium",
+    "strength": "support"
+  },
+  "cost": {
+    "typical_price_eur_kg": 40
+  },
+  "contributed_by": "swordlab"
+}

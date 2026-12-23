@@ -1,6 +1,7 @@
 {
   "manufacturer": "Nova3D",
   "model": "BENE4 MONO",
+  "full_name": "Nova3D Bene4 Mono",
   "technology": "SLA",
   "status": "current",
   "specs": {

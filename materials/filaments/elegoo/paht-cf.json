@@ -1,0 +1,13 @@
+{
+  "brand": "Elegoo",
+  "product": "PAHT-CF",
+  "type": "PA-CF",
+  "technology": "FDM",
+  "specs": {
+    "density_g_cm3": 1.25
+  },
+  "cost": {
+    "typical_price_per_kg": 43.99
+  },
+  "contributed_by": "swordlab"
+}

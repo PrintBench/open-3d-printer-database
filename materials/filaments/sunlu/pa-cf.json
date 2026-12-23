@@ -1,0 +1,20 @@
+{
+  "brand": "Sunlu",
+  "product": "PA-CF",
+  "type": "PA-CF",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.18,
+    "nozzle_temp_min": 260,
+    "nozzle_temp_max": 290,
+    "bed_temp_min": 80,
+    "bed_temp_max": 100,
+    "ease_of_print": "low",
+    "strength": "very high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 42
+  },
+  "contributed_by": "swordlab"
+}

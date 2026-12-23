@@ -4,12 +4,13 @@
   "type": "tough",
   "technology": "SLA",
   "specs": {
-    "density_g_cm3": 1.15,
+    "density_g_cm3": 1.12,
     "ease_of_print": "medium",
     "strength": "very-high"
   },
   "cost": {
-    "typical_price_eur_kg": 38
+    "typical_price_eur_kg": 38,
+    "typical_price_per_kg": 38
   },
   "contributed_by": "swordlab"
 }

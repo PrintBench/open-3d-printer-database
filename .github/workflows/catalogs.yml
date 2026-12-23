@@ -1,0 +1,51 @@
+name: Catalogs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: pip install jsonschema==4.25.1
+      - run: python3 scripts/validate.py
+      - run: python3 scripts/build_catalogs.py
+
+  # Commits the rebuilt catalogs to main. Pushes made with the workflow token do
+  # not start another run, so this cannot loop.
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: publish-catalogs
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: python3 scripts/build_catalogs.py
+      - name: Commit changed catalogs
+        run: |
+          if git diff --quiet; then
+            echo "Catalogs are already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild catalogs" catalog.json materials_catalog.json README.md
+          git push

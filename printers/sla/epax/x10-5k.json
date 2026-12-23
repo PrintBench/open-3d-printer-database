@@ -1,6 +1,7 @@
 {
   "manufacturer": "Epax",
   "model": "X10 5K",
+  "full_name": "EPAX X10 5K",
   "technology": "SLA",
   "status": "current",
   "specs": {

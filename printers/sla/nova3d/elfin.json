@@ -1,6 +1,7 @@
 {
   "manufacturer": "Nova3D",
   "model": "ELFIN",
+  "full_name": "Nova3D Elfin",
   "technology": "SLA",
   "status": "current",
   "specs": {

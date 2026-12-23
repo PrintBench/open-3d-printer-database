@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "3D Printing Material Entry",
+  "type": "object",
+  "required": ["brand", "product", "type", "technology"],
+  "additionalProperties": false,
+  "properties": {
+    "brand": { "type": "string", "minLength": 1 },
+    "product": { "type": "string", "minLength": 1 },
+    "type": { "type": "string", "description": "Material family (e.g. PLA, PETG-CF, water-washable)" },
+    "technology": { "type": "string", "enum": ["FDM", "SLA", "SLS"] },
+    "specs": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "density_g_cm3": { "type": "number", "exclusiveMinimum": 0 },
+        "diameter_mm": { "type": ["number", "null"] },
+        "nozzle_temp_min": { "type": ["number", "null"] },
+        "nozzle_temp_max": { "type": ["number", "null"] },
+        "bed_temp_min": { "type": ["number", "null"] },
+        "bed_temp_max": { "type": ["number", "null"] },
+        "ease_of_print": { "type": "string", "description": "e.g. low, medium, high" },
+        "strength": { "type": "string", "description": "e.g. low, medium, high, very-high" },
+        "is_multi_color": { "type": "boolean" }
+      }
+    },
+    "cost": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "typical_price_eur_kg": { "type": "number", "description": "Typical retail price in EUR per kg" },
+        "typical_price_per_kg": { "type": "number", "description": "Imported price per kg with no currency recorded. Use typical_price_eur_kg for new entries" }
+      }
+    },
+    "url": { "type": "string", "pattern": "^https://", "description": "Product page" },
+    "contributed_by": { "type": "string", "description": "GitHub username of contributor" }
+  }
+}

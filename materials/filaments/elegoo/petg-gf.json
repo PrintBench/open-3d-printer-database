@@ -1,0 +1,13 @@
+{
+  "brand": "Elegoo",
+  "product": "PETG-GF",
+  "type": "PETG-GF",
+  "technology": "FDM",
+  "specs": {
+    "density_g_cm3": 1.29
+  },
+  "cost": {
+    "typical_price_per_kg": 20.99
+  },
+  "contributed_by": "swordlab"
+}

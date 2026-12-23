@@ -1,6 +1,7 @@
 {
   "manufacturer": "Elegoo",
   "model": "MARS2 PRO",
+  "full_name": "Elegoo Mars 2 Pro",
   "technology": "SLA",
   "status": "current",
   "specs": {

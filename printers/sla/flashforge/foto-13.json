@@ -1,6 +1,7 @@
 {
   "manufacturer": "Flashforge",
   "model": "FOTO 13",
+  "full_name": "FlashForge Foto 13.3",
   "technology": "SLA",
   "status": "current",
   "specs": {

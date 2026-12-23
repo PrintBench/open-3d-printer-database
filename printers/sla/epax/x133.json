@@ -1,6 +1,7 @@
 {
   "manufacturer": "Epax",
   "model": "X133",
+  "full_name": "EPAX X133 6K",
   "technology": "SLA",
   "status": "current",
   "specs": {

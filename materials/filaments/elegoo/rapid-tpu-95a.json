@@ -1,0 +1,13 @@
+{
+  "brand": "Elegoo",
+  "product": "Rapid TPU 95A",
+  "type": "TPU",
+  "technology": "FDM",
+  "specs": {
+    "density_g_cm3": 1.16
+  },
+  "cost": {
+    "typical_price_per_kg": 17.99
+  },
+  "contributed_by": "swordlab"
+}

@@ -1,6 +1,7 @@
 {
   "manufacturer": "Peopoly",
   "model": "PHENOM",
+  "full_name": "Peopoly Phenom",
   "technology": "SLA",
   "status": "current",
   "specs": {

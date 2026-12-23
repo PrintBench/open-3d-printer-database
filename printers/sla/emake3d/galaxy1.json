@@ -1,6 +1,7 @@
 {
   "manufacturer": "Emake3D",
   "model": "GALAXY1",
+  "full_name": "Emake3D Galaxy 1",
   "technology": "SLA",
   "status": "current",
   "specs": {

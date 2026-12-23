@@ -1,0 +1,20 @@
+{
+  "brand": "Stampatreddi",
+  "product": "PC-PBT",
+  "type": "PC-PBT",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.22,
+    "nozzle_temp_min": 260,
+    "nozzle_temp_max": 290,
+    "bed_temp_min": 90,
+    "bed_temp_max": 120,
+    "ease_of_print": "low",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 50
+  },
+  "contributed_by": "swordlab"
+}

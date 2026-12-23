@@ -1,0 +1,20 @@
+{
+  "brand": "JAYO",
+  "product": "PETG",
+  "type": "PETG",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.27,
+    "nozzle_temp_min": 220,
+    "nozzle_temp_max": 250,
+    "bed_temp_min": 70,
+    "bed_temp_max": 80,
+    "ease_of_print": "medium",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 15
+  },
+  "contributed_by": "swordlab"
+}

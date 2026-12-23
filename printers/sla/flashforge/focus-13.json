@@ -1,6 +1,7 @@
 {
   "manufacturer": "Flashforge",
   "model": "FOCUS 13",
+  "full_name": "FlashForge Focus 13.3",
   "technology": "SLA",
   "status": "current",
   "specs": {

@@ -1,6 +1,7 @@
 {
   "manufacturer": "Flashforge",
   "model": "EXPLORER MAX",
+  "full_name": "FlashForge Explorer MAX",
   "technology": "SLA",
   "status": "current",
   "specs": {

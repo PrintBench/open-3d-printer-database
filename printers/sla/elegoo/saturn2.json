@@ -1,6 +1,7 @@
 {
   "manufacturer": "Elegoo",
   "model": "SATURN2",
+  "full_name": "Elegoo Saturn 2",
   "technology": "SLA",
   "status": "current",
   "specs": {

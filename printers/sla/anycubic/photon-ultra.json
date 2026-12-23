@@ -1,6 +1,7 @@
 {
   "manufacturer": "Anycubic",
   "model": "PHOTON ULTRA",
+  "full_name": "Anycubic Photon Ultra",
   "technology": "SLA",
   "status": "current",
   "specs": {

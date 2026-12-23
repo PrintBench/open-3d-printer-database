@@ -1,0 +1,15 @@
+{
+  "brand": "Anycubic",
+  "product": "Water-Wash ABS-Like Resin 3.0",
+  "type": "Water-Washable ABS-Like",
+  "technology": "SLA",
+  "specs": {
+    "density_g_cm3": 1.12,
+    "ease_of_print": "very high",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 27.59
+  },
+  "contributed_by": "swordlab"
+}

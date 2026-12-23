@@ -1,6 +1,7 @@
 {
   "manufacturer": "Epax",
   "model": "X1",
+  "full_name": "EPAX X1",
   "technology": "SLA",
   "status": "current",
   "specs": {

@@ -1,6 +1,7 @@
 {
   "manufacturer": "Wanhao",
   "model": "CGR MONO",
+  "full_name": "Wanhao CGR Mono",
   "technology": "SLA",
   "status": "current",
   "specs": {

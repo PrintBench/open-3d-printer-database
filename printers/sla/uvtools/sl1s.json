@@ -1,6 +1,7 @@
 {
   "manufacturer": "UVtools",
   "model": "SL1S",
+  "full_name": "UVtools Prusa SL1S SPEED",
   "technology": "SLA",
   "status": "current",
   "specs": {

@@ -1,0 +1,20 @@
+{
+  "brand": "Fiberlogy",
+  "product": "Nylon PA12",
+  "type": "PA",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.01,
+    "nozzle_temp_min": 250,
+    "nozzle_temp_max": 275,
+    "bed_temp_min": 90,
+    "bed_temp_max": 110,
+    "ease_of_print": "low",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 55
+  },
+  "contributed_by": "swordlab"
+}

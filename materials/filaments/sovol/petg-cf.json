@@ -1,0 +1,13 @@
+{
+  "brand": "Sovol",
+  "product": "PETG-CF",
+  "type": "PETG-CF",
+  "technology": "FDM",
+  "specs": {
+    "density_g_cm3": 1.3
+  },
+  "cost": {
+    "typical_price_per_kg": 26.99
+  },
+  "contributed_by": "swordlab"
+}

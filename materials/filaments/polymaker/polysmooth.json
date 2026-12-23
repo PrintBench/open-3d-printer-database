@@ -1,0 +1,20 @@
+{
+  "brand": "Polymaker",
+  "product": "PolySmooth",
+  "type": "PVB",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.1,
+    "nozzle_temp_min": 190,
+    "nozzle_temp_max": 220,
+    "bed_temp_min": 25,
+    "bed_temp_max": 70,
+    "ease_of_print": "medium",
+    "strength": "medium"
+  },
+  "cost": {
+    "typical_price_eur_kg": 38
+  },
+  "contributed_by": "swordlab"
+}

@@ -1,0 +1,20 @@
+{
+  "brand": "FormFutura",
+  "product": "Carbonfill",
+  "type": "PETG-CF",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.13,
+    "nozzle_temp_min": 220,
+    "nozzle_temp_max": 260,
+    "bed_temp_min": 50,
+    "bed_temp_max": 65,
+    "ease_of_print": "medium",
+    "strength": "high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 62
+  },
+  "contributed_by": "swordlab"
+}

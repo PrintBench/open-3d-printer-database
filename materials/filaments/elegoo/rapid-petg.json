@@ -1,0 +1,13 @@
+{
+  "brand": "Elegoo",
+  "product": "Rapid PETG",
+  "type": "PETG",
+  "technology": "FDM",
+  "specs": {
+    "density_g_cm3": 1.29
+  },
+  "cost": {
+    "typical_price_per_kg": 13.99
+  },
+  "contributed_by": "swordlab"
+}

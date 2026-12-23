@@ -1,6 +1,7 @@
 {
   "manufacturer": "Flashforge",
   "model": "FOTO 6",
+  "full_name": "FlashForge Foto 6.0",
   "technology": "SLA",
   "status": "current",
   "specs": {

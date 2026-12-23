@@ -1,6 +1,7 @@
 {
   "manufacturer": "Nova3D",
   "model": "BENE5",
+  "full_name": "Nova3D Bene5",
   "technology": "SLA",
   "status": "current",
   "specs": {

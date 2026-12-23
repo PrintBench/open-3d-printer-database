@@ -1,6 +1,7 @@
 {
   "manufacturer": "Zortrax",
   "model": "INKSPIRE",
+  "full_name": "Zortrax Inkspire",
   "technology": "SLA",
   "status": "current",
   "specs": {

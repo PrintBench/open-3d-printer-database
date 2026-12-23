@@ -1,0 +1,20 @@
+{
+  "brand": "Nanovia",
+  "product": "PP CF",
+  "type": "PP-CF",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 0.92,
+    "nozzle_temp_min": 230,
+    "nozzle_temp_max": 260,
+    "bed_temp_min": 90,
+    "bed_temp_max": 110,
+    "ease_of_print": "low",
+    "strength": "very high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 75
+  },
+  "contributed_by": "swordlab"
+}

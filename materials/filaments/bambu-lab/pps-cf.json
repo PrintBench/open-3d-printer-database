@@ -1,0 +1,20 @@
+{
+  "brand": "Bambu Lab",
+  "product": "PPS-CF",
+  "type": "PPS-CF",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.35,
+    "nozzle_temp_min": 310,
+    "nozzle_temp_max": 340,
+    "bed_temp_min": 100,
+    "bed_temp_max": 120,
+    "ease_of_print": "low",
+    "strength": "very high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 159.16
+  },
+  "contributed_by": "swordlab"
+}

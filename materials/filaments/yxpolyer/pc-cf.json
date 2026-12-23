@@ -1,0 +1,20 @@
+{
+  "brand": "Yxpolyer",
+  "product": "PC-CF",
+  "type": "PC-CF",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.16,
+    "nozzle_temp_min": 240,
+    "nozzle_temp_max": 280,
+    "bed_temp_min": 100,
+    "bed_temp_max": 110,
+    "ease_of_print": "low",
+    "strength": "very high"
+  },
+  "cost": {
+    "typical_price_eur_kg": 42
+  },
+  "contributed_by": "swordlab"
+}

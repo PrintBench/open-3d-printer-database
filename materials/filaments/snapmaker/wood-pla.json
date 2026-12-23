@@ -1,0 +1,20 @@
+{
+  "brand": "Snapmaker",
+  "product": "Wood PLA",
+  "type": "PLA-Wood",
+  "technology": "FDM",
+  "specs": {
+    "diameter_mm": 1.75,
+    "density_g_cm3": 1.2,
+    "nozzle_temp_min": 190,
+    "nozzle_temp_max": 215,
+    "bed_temp_min": 55,
+    "bed_temp_max": 65,
+    "ease_of_print": "medium",
+    "strength": "low-medium"
+  },
+  "cost": {
+    "typical_price_eur_kg": 27.99
+  },
+  "contributed_by": "swordlab"
+}
