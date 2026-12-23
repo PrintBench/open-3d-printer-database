@@ -19,5 +19,645 @@
     "typical_bed_temp": 60,
     "typical_nozzle_temp": 220
   },
+  "maintenance": {
+    "source": {
+      "publisher": "Bambu Lab",
+      "url": "https://wiki.bambulab.com/en/a1-mini/maintenance/period-maintenance",
+      "updated_on": "2026-11-11",
+      "checked_on": "2026-12-23"
+    },
+    "tasks": [
+      {
+        "id": "x-axis-lubricate",
+        "name": "Clean and oil the X-axis linear rail",
+        "category": "motion",
+        "component": "x-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "tweezers"
+        ],
+        "supplies": [
+          "lubricating-oil",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Remove lumps and strands of filament with tweezers, then wipe off dust and stains.",
+          "Apply oil to the rail.",
+          "Slide the toolhead back and forth to spread the oil along the whole rail."
+        ],
+        "warnings": [
+          "Do not put grease on the X axis."
+        ]
+      },
+      {
+        "id": "y-axis-lubricate",
+        "name": "Clean and oil the Y-axis rails",
+        "category": "motion",
+        "component": "y-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "tweezers"
+        ],
+        "supplies": [
+          "lubricating-oil",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Remove lumps and strands of filament with tweezers, then wipe off dust and stains.",
+          "Apply oil to the rails on both sides.",
+          "Slide the heatbed back and forth to spread the oil."
+        ]
+      },
+      {
+        "id": "z-axis-rail-lubricate",
+        "name": "Clean and oil the Z-axis linear rail",
+        "category": "motion",
+        "component": "z-axis-rail",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month"
+          }
+        ],
+        "power": "both",
+        "tools": [
+          "tweezers"
+        ],
+        "supplies": [
+          "lubricating-oil",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Remove lumps and strands of filament with tweezers, then wipe off dust and stains.",
+          "Clear debris out of the grooves in the rail.",
+          "Oil the rail and the filling hole in the middle of the slider.",
+          "Turn the printer on and move the Z axis up and down to spread the oil."
+        ]
+      },
+      {
+        "id": "z-axis-lead-screw-lubricate",
+        "name": "Lubricate the Z-axis lead screw",
+        "category": "motion",
+        "component": "z-axis-lead-screws",
+        "actions": [
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          }
+        ],
+        "power": "both",
+        "supplies": [
+          "lubricating-grease"
+        ],
+        "instructions": [
+          "Apply grease to the working length of the screw and to the bottom bearing.",
+          "Turn the printer on and move the X axis up and down to spread it."
+        ],
+        "warnings": [
+          "Oil also works but evaporates sooner, so grease is recommended."
+        ]
+      },
+      {
+        "id": "idler-pulleys-lubricate",
+        "name": "Oil the X-axis idler pulley",
+        "category": "motion",
+        "component": "idler-pulleys",
+        "actions": [
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key"
+        ],
+        "supplies": [
+          "lubricating-oil"
+        ],
+        "instructions": [
+          "Near the X-axis end cover, put a little oil between the belt and the idler pulley."
+        ]
+      },
+      {
+        "id": "belts-tension",
+        "name": "Re-tension the X and Y belts",
+        "category": "motion",
+        "component": "belts",
+        "actions": [
+          "inspect",
+          "tension"
+        ],
+        "triggers": [
+          {
+            "type": "printer_alert",
+            "description": "The printer reports a loose belt"
+          },
+          {
+            "type": "wear",
+            "description": "The belt is clearly worn and affects print quality. Replace it"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key"
+        ],
+        "instructions": [
+          "X: loosen the screw behind the toolhead, slide the toolhead along the rail, then tighten.",
+          "Y: remove the rear cover, loosen the tensioning screw, push the tensioner along the axis 2-3 times, then tighten."
+        ]
+      },
+      {
+        "id": "extruder-clean",
+        "name": "Clean the extruder",
+        "category": "extruder",
+        "component": "extruder",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "Under-extrusion or a clogged extruder"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "tweezers",
+          "hex-key",
+          "air-blower"
+        ],
+        "instructions": [
+          "Remove the filament press block and loosen the cutter lever.",
+          "Pull out filament strands with tweezers and blow out dust.",
+          "If needed, take out and clean the filament hub."
+        ]
+      },
+      {
+        "id": "extruder-gears-clean",
+        "name": "Clean the extruder gears",
+        "category": "extruder",
+        "component": "extruder-gears",
+        "actions": [
+          "clean",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 5,
+            "unit": "spool",
+            "condition": {
+              "filament": "standard"
+            }
+          },
+          {
+            "every": 2,
+            "unit": "spool",
+            "condition": {
+              "filament": "abrasive"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "Under-extrusion or a clog that basic cleaning does not fix"
+          },
+          {
+            "type": "wear",
+            "description": "The gears are clearly worn"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "tweezers",
+          "hex-key",
+          "air-blower"
+        ],
+        "supplies": [
+          "extruder-gears"
+        ],
+        "instructions": [
+          "Remove the extruder front cover and take out the gear assembly.",
+          "Clean off all debris.",
+          "Replace the assembly if it is clearly worn and cleaning does not help."
+        ]
+      },
+      {
+        "id": "filament-sensor-clean",
+        "name": "Clean the filament sensor board",
+        "category": "sensors",
+        "component": "filament-sensor",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "False filament sensor alarms"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key",
+          "air-blower"
+        ],
+        "instructions": [
+          "Remove the two screws and carefully draw out the bottom bracket.",
+          "Remove the two screws holding the sensor board.",
+          "Blow debris off the board."
+        ],
+        "warnings": [
+          "Do not pull the connecting cable out too far."
+        ]
+      },
+      {
+        "id": "purge-wiper-clean",
+        "name": "Clean the purge wiper",
+        "category": "hotend",
+        "component": "purge-wiper",
+        "actions": [
+          "inspect",
+          "clean",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "Waste has built up on the wiper"
+          },
+          {
+            "type": "wear",
+            "description": "The wiper is deformed"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "tweezers",
+          "hex-key",
+          "air-blower"
+        ],
+        "instructions": [
+          "Move the toolhead away from the purge wiper.",
+          "Remove waste with tweezers and blow off residue.",
+          "Replace the wiper if it is deformed."
+        ]
+      },
+      {
+        "id": "part-cooling-fan-clean",
+        "name": "Clean the part cooling fan",
+        "category": "cooling",
+        "component": "part-cooling-fan",
+        "actions": [
+          "inspect",
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "week"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "tweezers",
+          "brush"
+        ],
+        "supplies": [
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Check the air duct for debris and dust, and clean it.",
+          "If dust has built up inside, remove the fan, undo the four screws on the back and brush it out."
+        ]
+      },
+      {
+        "id": "hotend-fan-clean",
+        "name": "Clean the hotend cooling fan",
+        "category": "cooling",
+        "component": "hotend-fan",
+        "actions": [
+          "inspect",
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "week"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "tweezers"
+        ],
+        "supplies": [
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Remove the hotend.",
+          "Check the air duct for debris and dust, and clean it."
+        ]
+      },
+      {
+        "id": "mainboard-fan-clean",
+        "name": "Clean the mainboard cooling fan",
+        "category": "cooling",
+        "component": "mainboard-fan",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "printer_alert",
+            "description": "The printer reports a mainboard fan problem"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "compressed-air",
+          "tweezers"
+        ],
+        "supplies": [
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Blow the dust out with compressed air, or remove the base plate and wipe the fan."
+        ]
+      },
+      {
+        "id": "silicone-sock-replace",
+        "name": "Replace the hotend silicone sock",
+        "category": "hotend",
+        "component": "silicone-sock",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The sock is worn or torn, or no longer stays on the hotend"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "silicone-sock"
+        ],
+        "instructions": [
+          "Let the hotend cool to room temperature.",
+          "Pull off the old sock and check it for damage.",
+          "Fit a new sock and make sure it sits securely."
+        ],
+        "warnings": [
+          "Always refit the sock. Printing without it can cause hotend temperature warnings."
+        ]
+      },
+      {
+        "id": "nozzle-clean",
+        "name": "Clean the nozzle",
+        "category": "hotend",
+        "component": "hotend",
+        "actions": [
+          "clean",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 5,
+            "unit": "spool",
+            "condition": {
+              "filament": "standard"
+            }
+          },
+          {
+            "every": 2,
+            "unit": "spool",
+            "condition": {
+              "filament": "abrasive"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The nozzle is worn and leaks filament"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "heat-resistant-gloves"
+        ],
+        "supplies": [
+          "hotend"
+        ],
+        "instructions": [
+          "Clean the nozzle.",
+          "Replace the hotend if it is worn and leaks, or if cleaning does not improve extrusion."
+        ],
+        "warnings": [
+          "If residue stops the hotend coming off, heat it to 80 °C first to soften it."
+        ]
+      },
+      {
+        "id": "heating-assembly-clean",
+        "name": "Clean the hotend heating assembly",
+        "category": "hotend",
+        "component": "heating-assembly",
+        "actions": [
+          "clean",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month"
+          }
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The assembly or its cable is broken, or heating fails. Replace it"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "heat-resistant-gloves",
+          "tweezers"
+        ],
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Remove the silicone sock and clean residue off the hotend.",
+          "Remove the hotend and wipe the heating assembly with a cloth dampened with alcohol, held in tweezers.",
+          "Refit the hotend and the sock."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/a1-mini/maintenance/hotend-heating-assembly-replacement"
+      },
+      {
+        "id": "filament-cutter-check",
+        "name": "Check the filament cutter blade",
+        "category": "extruder",
+        "component": "filament-cutter",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "spool",
+            "condition": {
+              "filament": "standard"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "Filament is not cut cleanly, or unloads and retractions keep failing"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key"
+        ],
+        "supplies": [
+          "filament-cutter-blade"
+        ],
+        "instructions": [
+          "Check the blade for dullness or chips.",
+          "Fit a new blade if it is dull or damaged."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/a1-mini/maintenance/filament-cutter-replacement"
+      },
+      {
+        "id": "ptfe-tube-replace",
+        "name": "Replace the PTFE tubes",
+        "category": "filament_path",
+        "component": "ptfe-tubes",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 6,
+            "unit": "spool",
+            "condition": {
+              "filament": "standard"
+            }
+          },
+          {
+            "every": 2,
+            "unit": "spool",
+            "condition": {
+              "filament": "abrasive"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The tube is clearly worn"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "tweezers"
+        ],
+        "supplies": [
+          "ptfe-tube"
+        ],
+        "instructions": [
+          "Press down the connector on the filament hub and pull the tube up.",
+          "Fit a new tube (4 mm outer, 2.5 mm inner diameter)."
+        ]
+      },
+      {
+        "id": "nozzle-wiper-replace",
+        "name": "Replace the nozzle wiper",
+        "category": "hotend",
+        "component": "nozzle-wiper",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The silicone wiper is damaged or the metal wiper is deformed"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key"
+        ],
+        "supplies": [
+          "nozzle-wiper"
+        ],
+        "instructions": [
+          "Replace the silicone wiper together with its base.",
+          "Replace the metal wiper on its own if only that is deformed."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/a1/maintenance/nozzle-wiper-replacement"
+      },
+      {
+        "id": "build-plate-clean",
+        "name": "Clean the build plate",
+        "category": "bed",
+        "component": "build-plate",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "off",
+        "instructions": [
+          "Clean the textured PEI plate as described in the guide.",
+          "Avoid touching the clean surface, as skin oil weakens adhesion."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/filament-acc/acc/pei-plate-clean-guide"
+      }
+    ],
+    "notes": [
+      "AMS units have their own maintenance guide and are not covered here."
+    ]
+  },
   "contributed_by": "swordlab"
 }

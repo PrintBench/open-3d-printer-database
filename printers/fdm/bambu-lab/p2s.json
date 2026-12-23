@@ -26,5 +26,455 @@
     "typical_bed_temp": 60,
     "typical_nozzle_temp": 220
   },
+  "maintenance": {
+    "source": {
+      "publisher": "Bambu Lab",
+      "url": "https://wiki.bambulab.com/en/p2s/maintenance/period-maintenance",
+      "updated_on": "2026-12-07",
+      "checked_on": "2026-12-23"
+    },
+    "tasks": [
+      {
+        "id": "x-axis-lubricate",
+        "name": "Clean and oil the X-axis shafts",
+        "category": "motion",
+        "component": "x-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 5
+              }
+            }
+          },
+          {
+            "every": 2,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 1,
+                "below": 5
+              }
+            }
+          },
+          {
+            "every": 3,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "below": 1
+              }
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe the shafts until no oil stains or filament debris remain, and clean the belts if they are dirty.",
+          "Apply 1-2 drops of oil every 5 cm to the upper and lower shafts.",
+          "Slide the toolhead along the full axis 3-5 times.",
+          "Wipe excess oil from the ends of the shafts."
+        ],
+        "warnings": [
+          "Move the toolhead slowly so the graphite bearings can absorb the oil.",
+          "Use oil, not grease."
+        ]
+      },
+      {
+        "id": "y-axis-lubricate",
+        "name": "Clean and oil the Y-axis shafts",
+        "category": "motion",
+        "component": "y-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 5
+              }
+            }
+          },
+          {
+            "every": 2,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 1,
+                "below": 5
+              }
+            }
+          },
+          {
+            "every": 3,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "below": 1
+              }
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe both shafts with a cloth dampened with alcohol.",
+          "Apply 1-2 drops of oil every 5 cm.",
+          "Slide the toolhead along the axis 3-5 times.",
+          "Wipe off excess oil."
+        ],
+        "warnings": [
+          "Use oil, not grease."
+        ]
+      },
+      {
+        "id": "z-axis-lubricate",
+        "name": "Clean and lubricate the Z axis",
+        "category": "motion",
+        "component": "z-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 5
+              }
+            }
+          },
+          {
+            "every": 4,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 1,
+                "below": 5
+              }
+            }
+          },
+          {
+            "every": 5,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "below": 1
+              }
+            }
+          }
+        ],
+        "power": "on",
+        "tools": [
+          "tweezers"
+        ],
+        "supplies": [
+          "lubricating-oil",
+          "lubricating-grease",
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Lower the bed to its lowest point from the screen.",
+          "Wipe the three lead screws and the left and right guide shafts with a cloth dampened with alcohol, picking debris out of the threads and nuts with tweezers.",
+          "Apply grease to the lead screws and oil to the guide shafts.",
+          "Run the bed from bottom to top and back 3-5 times.",
+          "Oil the bearings at the bottom of the three lead screws."
+        ]
+      },
+      {
+        "id": "z-belt-idler-lubricate",
+        "name": "Oil a squeaking Z belt idler",
+        "category": "motion",
+        "component": "z-axis-belt",
+        "actions": [
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "The Z belt squeaks as the bed moves"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil"
+        ],
+        "instructions": [
+          "Put one very small drop of oil where the belt meets the Z belt tensioner idler."
+        ],
+        "warnings": [
+          "Too much oil can stop the Z axis working correctly."
+        ]
+      },
+      {
+        "id": "full-calibration",
+        "name": "Run a full calibration",
+        "category": "motion",
+        "component": "motion-system",
+        "actions": [
+          "calibrate"
+        ],
+        "triggers": [
+          {
+            "type": "event",
+            "description": "The X, Y and Z axes have been cleaned and lubricated"
+          }
+        ],
+        "power": "on",
+        "instructions": [
+          "Start a full calibration from the screen, covering motor noise cancellation, vibration compensation and auto bed levelling."
+        ]
+      },
+      {
+        "id": "extruder-clean",
+        "name": "Clean and grease the extruder",
+        "category": "extruder",
+        "component": "extruder-gears",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "The extruder is clogged"
+          },
+          {
+            "type": "periodic",
+            "description": "Clean periodically; no interval is given"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key",
+          "tweezers"
+        ],
+        "supplies": [
+          "lubricating-grease"
+        ],
+        "instructions": [
+          "Open the connector cover and unplug the filament sensor cable.",
+          "Remove the four H2.0 screws and take off the extruder.",
+          "Remove the two H1.5 screws and the Hall switch board.",
+          "Remove the yellow drive gear and clear out debris.",
+          "Apply a little grease to the two gear contact areas."
+        ],
+        "warnings": [
+          "Unplug the ribbon cable gently.",
+          "Excess grease can splash onto the filament and spoil adhesion."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/p2s/maintenance/extruder-cleaning-guide"
+      },
+      {
+        "id": "toolhead-fans-clean",
+        "name": "Clean the toolhead fans",
+        "category": "cooling",
+        "component": "toolhead-fans",
+        "actions": [
+          "inspect",
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "Dust has built up in a fan"
+          },
+          {
+            "type": "periodic",
+            "description": "Check after prolonged use; no interval is given"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "tweezers",
+          "brush"
+        ],
+        "supplies": [
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Remove the four screws behind the part cooling fan and ease the fan out.",
+          "Remove the hotend fan.",
+          "Clear dust and debris from both."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/p2s/maintenance/replace-hotend-heating-assembly-and-cooling-fan"
+      },
+      {
+        "id": "nozzle-clean",
+        "name": "Clean the nozzle and heater block",
+        "category": "hotend",
+        "component": "nozzle",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "on",
+        "tools": [
+          "heat-resistant-gloves"
+        ],
+        "supplies": [
+          "paper-towel"
+        ],
+        "instructions": [
+          "Heat the nozzle to about 250 °C from the screen.",
+          "Wearing heat-resistant gloves, remove the nozzle and wipe it with a clean paper towel.",
+          "Check the heater block is still at 250 °C, then wipe its surface."
+        ],
+        "warnings": [
+          "The nozzle and heater block are hot enough to burn. Wear heat-resistant gloves."
+        ]
+      },
+      {
+        "id": "filament-cutter-check",
+        "name": "Check the filament cutter blade",
+        "category": "extruder",
+        "component": "filament-cutter",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 8,
+            "every_max": 12,
+            "unit": "spool",
+            "condition": {
+              "filament": "standard"
+            }
+          },
+          {
+            "every": 4,
+            "every_max": 10,
+            "unit": "spool",
+            "condition": {
+              "filament": "abrasive"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "Filament is not cut cleanly, or unloads and retractions keep failing"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key"
+        ],
+        "supplies": [
+          "filament-cutter-blade"
+        ],
+        "instructions": [
+          "Check the blade for dullness or chips.",
+          "Fit a new blade if it is dull or damaged."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/p2s/maintenance/replace-filament-cutter-lever"
+      },
+      {
+        "id": "nozzle-wiper-replace",
+        "name": "Replace the nozzle wiper",
+        "category": "hotend",
+        "component": "nozzle-wiper",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The wiper is damaged or deformed"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "nozzle-wiper"
+        ],
+        "instructions": [
+          "Check the wiper and replace it if it is damaged or deformed."
+        ]
+      },
+      {
+        "id": "live-view-camera-clean",
+        "name": "Clean the live view camera",
+        "category": "sensors",
+        "component": "live-view-camera",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 6,
+            "unit": "month"
+          }
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "The remote view is blurred"
+          }
+        ],
+        "power": "off",
+        "instructions": [
+          "Gently wipe the camera lens clean."
+        ]
+      },
+      {
+        "id": "carbon-filter-replace",
+        "name": "Replace the activated carbon filter",
+        "category": "filtration",
+        "component": "carbon-filter",
+        "actions": [
+          "clean",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "The filter is heavily soiled"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "brush"
+        ],
+        "supplies": [
+          "carbon-filter"
+        ],
+        "instructions": [
+          "Release the side clip and open the filter cover.",
+          "Pull the filter out by its top and bottom handles and fit the new one.",
+          "If the cover is dirty, rinse and brush it under running water, then dry it completely."
+        ],
+        "warnings": [
+          "Moisture left on the cover can damage nearby electronics."
+        ]
+      }
+    ]
+  },
   "contributed_by": "swordlab"
 }

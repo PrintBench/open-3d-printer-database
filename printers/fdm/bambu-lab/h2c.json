@@ -15,5 +15,1016 @@
   "sources": [
     "stimalo overlay (community)"
   ],
+  "maintenance": {
+    "source": {
+      "publisher": "Bambu Lab",
+      "url": "https://wiki.bambulab.com/en/h2c/maintenance/period-maintenance",
+      "updated_on": "2026-12-07",
+      "checked_on": "2026-12-23"
+    },
+    "notes": [
+      "Covers 3D printing only. Laser and cutting modules are not included.",
+      "With firmware 01.01.00.00 or newer the printer also gives its own cleaning reminders."
+    ],
+    "tasks": [
+      {
+        "id": "x-axis-lubricate",
+        "name": "Clean and oil the X-axis linear rail",
+        "category": "motion",
+        "component": "x-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe the rail, moving the toolhead aside to reach all of it.",
+          "Apply oil to both the upper and lower sides of the rail.",
+          "Slide the toolhead left and right to spread the oil.",
+          "Wipe off any excess."
+        ]
+      },
+      {
+        "id": "y-axis-lubricate",
+        "name": "Clean and oil the Y-axis linear rods",
+        "category": "motion",
+        "component": "y-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe both rods with alcohol, moving the toolhead to reach the covered parts.",
+          "Apply oil along each rod.",
+          "Move the toolhead back and forth to spread the oil.",
+          "Wipe off any excess."
+        ]
+      },
+      {
+        "id": "z-axis-lubricate",
+        "name": "Clean and lubricate the Z-axis lead screws and rods",
+        "category": "motion",
+        "component": "z-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "both",
+        "supplies": [
+          "lubricating-oil",
+          "lubricating-grease",
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "With the printer off, wipe all three sets of lead screws and linear rods with alcohol.",
+          "Apply grease to the threaded lead screws and oil to the smooth rods.",
+          "Turn the printer on and move the bed up and down to spread the lubricant.",
+          "Wipe off any excess."
+        ],
+        "warnings": [
+          "Do not mix them up: grease is for the lead screws, oil is for the rods."
+        ]
+      },
+      {
+        "id": "left-nozzle-rail-lubricate",
+        "name": "Clean and oil the left nozzle lifting rail",
+        "category": "motion",
+        "component": "left-nozzle-lift-rail",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month"
+          }
+        ],
+        "power": "both",
+        "tools": [
+          "tweezers"
+        ],
+        "supplies": [
+          "lubricating-oil",
+          "isopropyl-alcohol",
+          "lint-free-cloth",
+          "cotton-swab"
+        ],
+        "instructions": [
+          "Remove the left nozzle, the front cover and the dual extruder filament guide.",
+          "Clean the rail and remove any debris.",
+          "Apply a little oil to the rail.",
+          "Pull out the induction hotend latch, wipe it, oil it and refit it.",
+          "Reassemble, turn the printer on and switch between the left and right nozzles 3-5 times to spread the oil."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/h2c/maintenance/replace-dual-extruder-filament-guide"
+      },
+      {
+        "id": "induction-hotend-rack-lubricate",
+        "name": "Clean and oil the induction hotend rack",
+        "category": "hotend",
+        "component": "induction-hotend-rack",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe the rack, its docks and its linear rods with alcohol.",
+          "Carefully wipe the six laser-etched markers.",
+          "Oil the four linear rods at the front and back.",
+          "Move the rack by hand to spread the oil, then wipe off any excess."
+        ]
+      },
+      {
+        "id": "full-calibration",
+        "name": "Run a full calibration",
+        "category": "motion",
+        "component": "motion-system",
+        "actions": [
+          "calibrate"
+        ],
+        "triggers": [
+          {
+            "type": "event",
+            "description": "Maintenance has been completed"
+          }
+        ],
+        "power": "on",
+        "instructions": [
+          "Start a full calibration from the screen, covering motor noise reduction, vibration compensation, bed levelling and nozzle offset."
+        ]
+      },
+      {
+        "id": "ptfe-adapter-clean",
+        "name": "Clean the 4-in-1 PTFE adapter",
+        "category": "filament_path",
+        "component": "ptfe-adapter",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          },
+          {
+            "type": "symptom",
+            "description": "Filament does not feed smoothly"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key",
+          "brush"
+        ],
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Release the tube couplers at both ends and remove the adapter from the back of the printer.",
+          "Remove the four H1.5 screws and open the housing.",
+          "Brush filament powder out of the channels and wipe the parts with alcohol.",
+          "Make sure everything is dry, then reassemble with the cleaning pad in place."
+        ]
+      },
+      {
+        "id": "toolhead-clean",
+        "name": "Clean the toolhead",
+        "category": "hotend",
+        "component": "toolhead",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "on",
+        "tools": [
+          "nozzle-cleaning-sponge",
+          "heat-resistant-gloves"
+        ],
+        "instructions": [
+          "Dampen the nozzle cleaning sponge with water.",
+          "Heat the hotend to the printing temperature of the loaded filament.",
+          "Holding the sponge by its handle, wipe the nozzle and the area around it until burnt residue is gone."
+        ],
+        "warnings": [
+          "The nozzle and heater block are hot enough to burn. Wear heat-resistant gloves."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/general/nozzle-cleaning-sponge"
+      },
+      {
+        "id": "left-nozzle-clean",
+        "name": "Clean the left nozzle and heater block",
+        "category": "hotend",
+        "component": "nozzle",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "on",
+        "tools": [
+          "heat-resistant-gloves"
+        ],
+        "supplies": [
+          "paper-towel"
+        ],
+        "instructions": [
+          "Heat the nozzle to about 250 °C from the screen.",
+          "Wearing heat-resistant gloves, remove the nozzle and wipe it with a clean paper towel.",
+          "Check the heater block is still at 250 °C, then wipe its surface."
+        ],
+        "warnings": [
+          "The nozzle and heater block are hot enough to burn. Wear heat-resistant gloves."
+        ]
+      },
+      {
+        "id": "induction-nozzle-clean",
+        "name": "Clean the induction nozzles",
+        "category": "hotend",
+        "component": "induction-hotend",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "on",
+        "tools": [
+          "heat-resistant-gloves"
+        ],
+        "supplies": [
+          "paper-towel"
+        ],
+        "instructions": [
+          "Heat the nozzle to 250 °C from the screen.",
+          "Unload the hotend onto the dock, then lift it off.",
+          "Wearing heat-resistant gloves, wipe it clean."
+        ],
+        "warnings": [
+          "The nozzle and heater block are hot enough to burn. Wear heat-resistant gloves."
+        ]
+      },
+      {
+        "id": "hotend-service",
+        "name": "Clean the left hotend",
+        "category": "hotend",
+        "component": "left-hotend",
+        "actions": [
+          "clean",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 5,
+            "unit": "spool",
+            "condition": {
+              "filament": "standard"
+            }
+          },
+          {
+            "every": 2,
+            "unit": "spool",
+            "condition": {
+              "filament": "abrasive"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The hotend is worn and leaks filament"
+          }
+        ],
+        "power": "on",
+        "supplies": [
+          "hotend"
+        ],
+        "instructions": [
+          "Clean out the hotend.",
+          "Replace the hotend if it is worn and still leaks or under-extrudes after cleaning."
+        ],
+        "warnings": [
+          "The nozzle and heater block are hot enough to burn. Wear heat-resistant gloves."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/h2/maintenance/replace-hotend"
+      },
+      {
+        "id": "filament-cutter-check",
+        "name": "Check the filament cutter blade",
+        "category": "extruder",
+        "component": "filament-cutter",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "every_max": 5,
+            "unit": "spool",
+            "condition": {
+              "filament": "standard"
+            }
+          },
+          {
+            "every": 1,
+            "every_max": 2,
+            "unit": "spool",
+            "condition": {
+              "filament": "abrasive"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "Filament is not cut cleanly, or unloads and retractions keep failing"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "filament-cutter-blade"
+        ],
+        "instructions": [
+          "Check the blade for dullness or chips.",
+          "Fit a new blade if it is dull or damaged."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/h2/maintenance/replace-filament-cutter-lever"
+      },
+      {
+        "id": "extruder-gears-clean",
+        "name": "Check and clean the extruder gears",
+        "category": "extruder",
+        "component": "extruder-gears",
+        "actions": [
+          "inspect",
+          "clean",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "week"
+          }
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "Dust is visible on the gears"
+          },
+          {
+            "type": "wear",
+            "description": "The gears show wear"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "extruder-gears"
+        ],
+        "instructions": [
+          "Check the gears and clear out any filament dust.",
+          "Replace the gears if they are worn."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/h2/maintenance/replace-dual-extruder-gears-switch-cam"
+      },
+      {
+        "id": "nozzle-wiper-replace",
+        "name": "Replace the nozzle wiper",
+        "category": "hotend",
+        "component": "nozzle-wiper",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The wiper is damaged or deformed"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "nozzle-wiper"
+        ],
+        "instructions": [
+          "Check the wiper and replace it if it is damaged or deformed."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/h2/maintenance/replace-nozzle-wiping-pad"
+      },
+      {
+        "id": "silicone-sock-replace",
+        "name": "Replace the hotend silicone sock",
+        "category": "hotend",
+        "component": "silicone-sock",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The sock is worn or torn, or no longer stays on the hotend"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "silicone-sock"
+        ],
+        "instructions": [
+          "Let the hotend cool to room temperature.",
+          "Pull off the old sock and check it for damage.",
+          "Fit a new sock and make sure it sits securely."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/h2c/maintenance/replace-induction-hotend-silicone-sleeve"
+      },
+      {
+        "id": "heatbed-clean",
+        "name": "Clean the heatbed",
+        "category": "bed",
+        "component": "heatbed",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Take off the build plate.",
+          "Wipe the bed surface and edges with alcohol, including the markers the cameras read.",
+          "Clean the nozzle offset sensor, the nozzle wiping steel and the calibration sticker at the rear.",
+          "Let the alcohol evaporate, then refit the plate."
+        ]
+      },
+      {
+        "id": "nozzle-camera-clean",
+        "name": "Clean the nozzle camera",
+        "category": "sensors",
+        "component": "nozzle-camera",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Lightly dampen a lint-free cloth with alcohol.",
+          "Wipe the lens clean."
+        ],
+        "warnings": [
+          "Wring the cloth out first so alcohol does not seep into the housing."
+        ]
+      },
+      {
+        "id": "toolhead-camera-clean",
+        "name": "Clean the toolhead camera",
+        "category": "sensors",
+        "component": "toolhead-camera",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Lightly dampen a lint-free cloth with alcohol.",
+          "Wipe the lens clean."
+        ],
+        "warnings": [
+          "Wring the cloth out first so alcohol does not seep into the housing."
+        ]
+      },
+      {
+        "id": "birdseye-camera-clean",
+        "name": "Clean the BirdsEye camera",
+        "category": "sensors",
+        "component": "birdseye-camera",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "requires": [
+          "birdseye-camera"
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Lightly dampen a lint-free cloth with alcohol.",
+          "Wipe the lens clean."
+        ],
+        "warnings": [
+          "Wring the cloth out first so alcohol does not seep into the housing."
+        ]
+      },
+      {
+        "id": "live-view-camera-clean",
+        "name": "Clean the live view camera",
+        "category": "sensors",
+        "component": "live-view-camera",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Lightly dampen a lint-free cloth with alcohol.",
+          "Wipe the lens clean."
+        ],
+        "warnings": [
+          "Wring the cloth out first so alcohol does not seep into the housing."
+        ]
+      },
+      {
+        "id": "flame-sensors-clean",
+        "name": "Clean the flame sensors",
+        "category": "sensors",
+        "component": "flame-sensors",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe the four sensors, one in each corner of the frame, with a lightly dampened cloth."
+        ],
+        "warnings": [
+          "Wring the cloth out first so alcohol does not seep into the housing."
+        ]
+      },
+      {
+        "id": "auxiliary-fan-clean",
+        "name": "Clean the auxiliary part cooling fan",
+        "category": "cooling",
+        "component": "auxiliary-fan",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe the top, face and sides of the fan with a dampened cloth."
+        ]
+      },
+      {
+        "id": "exhaust-fan-clean",
+        "name": "Clean the chamber exhaust fan",
+        "category": "cooling",
+        "component": "exhaust-fan",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "brush"
+        ],
+        "instructions": [
+          "Remove the exhaust grilles.",
+          "Brush dust off the outside of the fan."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/h2/maintenance/replace-active-chamber-exhaust"
+      },
+      {
+        "id": "exhaust-grilles-clean",
+        "name": "Clean the exhaust grilles",
+        "category": "cooling",
+        "component": "exhaust-grilles",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "brush"
+        ],
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Remove the seven grilles from top to bottom: push out, free the right side, rotate 90° clockwise and lift.",
+          "Brush off dust, then wipe with alcohol. Rinse if heavily soiled.",
+          "Refit from bottom to top, left side first."
+        ],
+        "warnings": [
+          "Dry completely before refitting. Moisture can damage nearby electronics."
+        ]
+      },
+      {
+        "id": "filter-cover-clean",
+        "name": "Clean the carbon filter cover",
+        "category": "filtration",
+        "component": "carbon-filter-cover",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "brush"
+        ],
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Put paper under the filter to catch dust.",
+          "Press the top of the cover, pull it outwards and remove it.",
+          "Brush both sides, then wipe with alcohol. Rinse if heavily soiled."
+        ],
+        "warnings": [
+          "Dry completely before refitting. Moisture can damage nearby electronics."
+        ]
+      },
+      {
+        "id": "carbon-filter-replace",
+        "name": "Replace the activated carbon filter",
+        "category": "filtration",
+        "component": "carbon-filter",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "The filter is stained, blocked or saturated"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "carbon-filter"
+        ],
+        "instructions": [
+          "Remove the filter cover.",
+          "Pull the filter out by its handle and fit the new one."
+        ]
+      },
+      {
+        "id": "exterior-clean",
+        "name": "Clean the exterior and screen",
+        "category": "enclosure",
+        "component": "exterior",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe the screen, front door and outer panels with a dampened cloth."
+        ]
+      },
+      {
+        "id": "top-cover-clean",
+        "name": "Clean the top cover",
+        "category": "enclosure",
+        "component": "top-cover",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe the glass, the top vent and the handle area."
+        ]
+      },
+      {
+        "id": "side-panels-clean",
+        "name": "Clean the side panels",
+        "category": "enclosure",
+        "component": "side-panels",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe the inside of the left and right panels with a dampened cloth, working it in behind the lead screws."
+        ]
+      },
+      {
+        "id": "inner-linings-clean",
+        "name": "Clean the inner linings",
+        "category": "enclosure",
+        "component": "inner-linings",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          },
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "filament": "high_temperature"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe the surface and top edge of the left and right linings.",
+          "Clear leftover filament off the purge wiper."
+        ]
+      },
+      {
+        "id": "chamber-floor-clean",
+        "name": "Clear the chamber floor",
+        "category": "enclosure",
+        "component": "chamber",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean as part of regular maintenance; no interval is given"
+          }
+        ],
+        "power": "both",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Raise the bed.",
+          "Remove waste filament and dust from the floor of the chamber."
+        ]
+      }
+    ]
+  },
   "contributed_by": "swordlab"
 }

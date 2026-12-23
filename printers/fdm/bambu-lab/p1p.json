@@ -19,5 +19,464 @@
     "typical_bed_temp": 65,
     "typical_nozzle_temp": 220
   },
+  "maintenance": {
+    "source": {
+      "publisher": "Bambu Lab",
+      "url": "https://wiki.bambulab.com/en/p1/maintenance/p1p-maintenance",
+      "updated_on": "2026-12-07",
+      "checked_on": "2026-12-23"
+    },
+    "notes": [
+      "Bambu Lab publishes one guide for the whole P1 series, so this schedule is shared between its models."
+    ],
+    "tasks": [
+      {
+        "id": "x-axis-rods-clean",
+        "name": "Clean the X-axis carbon rods",
+        "category": "motion",
+        "component": "x-axis",
+        "actions": [
+          "inspect",
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Dampen a lint-free cloth with isopropyl alcohol.",
+          "Wipe along the full length of both rods, moving the toolhead to reach the covered part.",
+          "Repeat until the cloth comes away clean."
+        ],
+        "warnings": [
+          "Never lubricate the carbon rods. Grease adds resistance and wear."
+        ]
+      },
+      {
+        "id": "yz-axis-rods-clean",
+        "name": "Clean the Y and Z linear rods",
+        "category": "motion",
+        "component": "yz-axis-rods",
+        "actions": [
+          "inspect",
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month"
+          },
+          {
+            "every": 5,
+            "unit": "spool",
+            "condition": {
+              "filament": "volatile"
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth",
+          "lubricating-oil"
+        ],
+        "instructions": [
+          "Dampen a lint-free cloth with isopropyl alcohol.",
+          "Wipe dust and debris off the Y and Z rods.",
+          "Finish with a thin, even coat of oil so the bare metal does not rust."
+        ],
+        "warnings": [
+          "Keep alcohol out of the X and Y bearings."
+        ]
+      },
+      {
+        "id": "yz-axis-rods-protect",
+        "name": "Protect the Y and Z linear rods from rust",
+        "category": "motion",
+        "component": "yz-axis-rods",
+        "actions": [
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "lint-free-cloth",
+          "cotton-swab"
+        ],
+        "instructions": [
+          "Clean the rods first.",
+          "Put a little light oil on a lint-free cloth and wipe a thin film along each rod.",
+          "Remove any excess with a cotton swab."
+        ],
+        "warnings": [
+          "Too much oil can drip onto the linear bearings."
+        ]
+      },
+      {
+        "id": "z-axis-lead-screws-lubricate",
+        "name": "Clean and grease the Z-axis lead screws",
+        "category": "motion",
+        "component": "z-axis-lead-screws",
+        "actions": [
+          "inspect",
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month"
+          }
+        ],
+        "power": "both",
+        "supplies": [
+          "lubricating-grease",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe dust and plastic off all three lead screws.",
+          "Home the bed and apply a thin coat of grease.",
+          "Lower the bed, coat the rest of the screws, then home again.",
+          "Run the bed up and down a few times to spread the grease.",
+          "Wipe away excess that collects near the lead screw nuts."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/general/lead-screws-lubrication"
+      },
+      {
+        "id": "extruder-clean",
+        "name": "Clean the extruder gears",
+        "category": "extruder",
+        "component": "extruder-gears",
+        "actions": [
+          "inspect",
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "Filament dust is visible on the yellow gear"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "compressed-air"
+        ],
+        "instructions": [
+          "Blow compressed air over the yellow gear.",
+          "Remove the hotend and blow out the underside of the extruder."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/p1/maintenance/extruder-cleaning-guide"
+      },
+      {
+        "id": "nozzle-clean",
+        "name": "Clean the nozzle",
+        "category": "hotend",
+        "component": "nozzle",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "The outside of the nozzle is dirty"
+          },
+          {
+            "type": "symptom",
+            "description": "Under-extrusion while printing"
+          },
+          {
+            "type": "periodic",
+            "description": "Clean regularly when printing carbon fibre filaments; no interval is given"
+          }
+        ],
+        "power": "on",
+        "tools": [
+          "heat-resistant-gloves",
+          "tweezers"
+        ],
+        "supplies": [
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Remove the extruder front cover and the silicone sock.",
+          "Heat the nozzle to 200 °C.",
+          "Wearing heat-resistant gloves, wipe the nozzle with tissue or cloth, or pick residue off with tweezers.",
+          "Do a cold pull to clear residue inside the nozzle."
+        ],
+        "warnings": [
+          "The nozzle and heater block are hot enough to burn. Wear heat-resistant gloves."
+        ]
+      },
+      {
+        "id": "filament-cutter-check",
+        "name": "Check the filament cutter blade",
+        "category": "extruder",
+        "component": "filament-cutter",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "every_max": 5,
+            "unit": "spool",
+            "condition": {
+              "filament": "standard"
+            }
+          },
+          {
+            "every": 1,
+            "every_max": 2,
+            "unit": "spool",
+            "condition": {
+              "filament": "abrasive"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "Filament is not cut cleanly, or unloads and retractions keep failing"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key"
+        ],
+        "supplies": [
+          "filament-cutter-blade"
+        ],
+        "instructions": [
+          "Check the blade for dullness or chips.",
+          "Fit a new blade if it is dull or damaged."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/x1/maintenance/replace-cutter"
+      },
+      {
+        "id": "silicone-sock-replace",
+        "name": "Replace the hotend silicone sock",
+        "category": "hotend",
+        "component": "silicone-sock",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The sock is worn or torn, or no longer stays on the hotend"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "silicone-sock"
+        ],
+        "instructions": [
+          "Let the hotend cool to room temperature.",
+          "Pull off the old sock and check it for damage.",
+          "Fit a new sock and make sure it sits securely."
+        ]
+      },
+      {
+        "id": "nozzle-wiper-check",
+        "name": "Check the nozzle wiper",
+        "category": "hotend",
+        "component": "nozzle-wiper",
+        "actions": [
+          "inspect",
+          "clean",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "print"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "nozzle-wiper"
+        ],
+        "instructions": [
+          "Remove any filament debris from the wiper.",
+          "Check the PTFE side is undamaged and the wiper sits horizontally.",
+          "Replace the wiper if it is damaged."
+        ]
+      },
+      {
+        "id": "idler-pulleys-lubricate",
+        "name": "Oil squeaking idler pulleys",
+        "category": "motion",
+        "component": "idler-pulleys",
+        "actions": [
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "Squeaking while printing or when the toolhead moves"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil"
+        ],
+        "instructions": [
+          "Put a small amount of oil at the top and bottom of the idler, between its flange and the plastic holder."
+        ],
+        "warnings": [
+          "Only oil idlers that squeak, as oil attracts dust.",
+          "Keep grease off the belts. It can make them slip and shift layers."
+        ]
+      },
+      {
+        "id": "fans-clean",
+        "name": "Clean the fans",
+        "category": "cooling",
+        "component": "fans",
+        "actions": [
+          "inspect",
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "week"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "compressed-air"
+        ],
+        "instructions": [
+          "Turn the printer off.",
+          "Hold the blades still and blow dust off them with compressed air.",
+          "Cover the hotend fan and the auxiliary fan, if fitted."
+        ]
+      },
+      {
+        "id": "chamber-camera-clean",
+        "name": "Clean the chamber camera lens",
+        "category": "sensors",
+        "component": "chamber-camera",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "week",
+            "condition": {
+              "filament": "volatile"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "The video is blurred or the lens is visibly dirty"
+          }
+        ],
+        "requires": [
+          "chamber-camera"
+        ],
+        "power": "off",
+        "supplies": [
+          "isopropyl-alcohol",
+          "microfibre-cloth",
+          "cotton-swab"
+        ],
+        "instructions": [
+          "Dampen a microfibre cloth or cotton swab with isopropyl alcohol.",
+          "Gently wipe the lens."
+        ]
+      },
+      {
+        "id": "ptfe-tube-check",
+        "name": "Check the PTFE tubes",
+        "category": "filament_path",
+        "component": "ptfe-tubes",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 10,
+            "unit": "spool",
+            "condition": {
+              "filament": "standard"
+            }
+          },
+          {
+            "every": 5,
+            "unit": "spool",
+            "condition": {
+              "filament": "abrasive"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The tube is clearly worn"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key"
+        ],
+        "supplies": [
+          "ptfe-tube"
+        ],
+        "instructions": [
+          "Press the tube coupler down with a hex key and pull the tube out.",
+          "Check the inside of the tube for wear.",
+          "Replace the tube if it is worn."
+        ],
+        "warnings": [
+          "Do not damage the black ribbon cable of the filament sensor."
+        ]
+      },
+      {
+        "id": "ptfe-coupler-replace",
+        "name": "Replace a faulty PTFE tube coupler",
+        "category": "filament_path",
+        "component": "ptfe-couplers",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The coupler or the tube end is damaged"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "ptfe-coupler"
+        ],
+        "instructions": [
+          "Remove the tube and check both it and the coupler for damage.",
+          "Replace the coupler if it is damaged."
+        ]
+      }
+    ]
+  },
   "contributed_by": "swordlab"
 }

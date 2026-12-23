@@ -15,5 +15,522 @@
   "sources": [
     "stimalo overlay (community)"
   ],
+  "maintenance": {
+    "source": {
+      "publisher": "Bambu Lab",
+      "url": "https://wiki.bambulab.com/en/x2d/maintenance/periodic-maintenance",
+      "updated_on": "2026-12-14",
+      "checked_on": "2026-12-23"
+    },
+    "tasks": [
+      {
+        "id": "x-axis-lubricate",
+        "name": "Clean and oil the X-axis shafts",
+        "category": "motion",
+        "component": "x-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 5
+              }
+            }
+          },
+          {
+            "every": 2,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 1,
+                "below": 5
+              }
+            }
+          },
+          {
+            "every": 3,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "below": 1
+              }
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe the shafts until no oil stains or filament debris remain, and clean the belts if they are dirty.",
+          "Apply 1-2 drops of oil every 5 cm to the upper and lower shafts.",
+          "Slide the toolhead along the full axis 3-5 times.",
+          "Wipe excess oil from the ends of the shafts."
+        ],
+        "warnings": [
+          "Move the toolhead slowly so the graphite bearings can absorb the oil."
+        ]
+      },
+      {
+        "id": "y-axis-lubricate",
+        "name": "Clean and oil the Y-axis shafts",
+        "category": "motion",
+        "component": "y-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 1,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 5
+              }
+            }
+          },
+          {
+            "every": 2,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 1,
+                "below": 5
+              }
+            }
+          },
+          {
+            "every": 3,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "below": 1
+              }
+            }
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil",
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Wipe both shafts with a cloth dampened with alcohol.",
+          "Apply 1-2 drops of oil every 5 cm.",
+          "Slide the toolhead along the axis 3-5 times.",
+          "Wipe off excess oil."
+        ]
+      },
+      {
+        "id": "z-axis-lubricate",
+        "name": "Clean and lubricate the Z axis",
+        "category": "motion",
+        "component": "z-axis",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "intervals": [
+          {
+            "every": 3,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 5
+              }
+            }
+          },
+          {
+            "every": 4,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "min": 1,
+                "below": 5
+              }
+            }
+          },
+          {
+            "every": 5,
+            "unit": "month",
+            "condition": {
+              "daily_print_hours": {
+                "below": 1
+              }
+            }
+          }
+        ],
+        "power": "on",
+        "tools": [
+          "tweezers"
+        ],
+        "supplies": [
+          "lubricating-oil",
+          "lubricating-grease",
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Lower the bed to its lowest point from the screen.",
+          "Wipe the three lead screws and the left and right guide shafts with a cloth dampened with alcohol, picking debris out of the threads and nuts with tweezers.",
+          "Apply grease to the lead screws and oil to the guide shafts.",
+          "Run the bed from bottom to top and back 3-5 times.",
+          "Wipe the top and bottom of the screws and shafts clean."
+        ],
+        "warnings": [
+          "Do not press the down button repeatedly. The bed can overshoot and hit the bottom."
+        ]
+      },
+      {
+        "id": "z-belt-idler-lubricate",
+        "name": "Oil a squeaking Z belt idler",
+        "category": "motion",
+        "component": "z-axis-belt",
+        "actions": [
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "The Z belt squeaks as the bed moves"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "lubricating-oil"
+        ],
+        "instructions": [
+          "Put one very small drop of oil where the belt meets the Z belt tensioner idler."
+        ]
+      },
+      {
+        "id": "full-calibration",
+        "name": "Run a full calibration",
+        "category": "motion",
+        "component": "motion-system",
+        "actions": [
+          "calibrate"
+        ],
+        "triggers": [
+          {
+            "type": "event",
+            "description": "The X, Y and Z axes have been cleaned and lubricated"
+          }
+        ],
+        "power": "on",
+        "instructions": [
+          "Start a full calibration from the screen, covering motor noise cancellation, vibration compensation and auto bed levelling."
+        ]
+      },
+      {
+        "id": "main-extruder-clean",
+        "name": "Clean the main extruder",
+        "category": "extruder",
+        "component": "main-extruder",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "compressed-air",
+          "hex-key"
+        ],
+        "supplies": [
+          "lubricating-grease"
+        ],
+        "instructions": [
+          "Remove the PTFE tube, the hotend clamp block and the left hotend.",
+          "Blow compressed air down through the top filament inlet.",
+          "Apply a little grease to the gears at the side of the toolhead.",
+          "For a deep clean, open the extruder housing, clear out debris and grease the two gear contact areas."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/x2d/maintenance/extruder-cleaning-guide"
+      },
+      {
+        "id": "auxiliary-extruder-clean",
+        "name": "Clean the auxiliary extruder",
+        "category": "extruder",
+        "component": "auxiliary-extruder",
+        "actions": [
+          "clean",
+          "lubricate"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean after extended use; no interval is given"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "compressed-air",
+          "spanner-8mm"
+        ],
+        "supplies": [
+          "lubricating-grease"
+        ],
+        "instructions": [
+          "Pull out the inlet PTFE tube, then loosen the outlet lock nut with an 8 mm spanner and pull out the outlet tube.",
+          "Support the extruder, push it up to release it from the rear panel and unplug its cable.",
+          "Blow debris out of the gears and filament path with compressed air.",
+          "Apply a small amount of grease to the black gear if needed."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/x2d/maintenance/replace-auxiliary-extruder"
+      },
+      {
+        "id": "ptfe-tube-replace",
+        "name": "Replace a loose auxiliary PTFE tube",
+        "category": "filament_path",
+        "component": "ptfe-tubes",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The tube moves although its lock nut is tight"
+          },
+          {
+            "type": "symptom",
+            "description": "Stringing or poor retraction"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "ptfe-tube"
+        ],
+        "instructions": [
+          "With the lock nut tight, try to move the tube at the auxiliary extruder outlet and at the right hotend inlet.",
+          "Replace the tube if it slides up and down."
+        ]
+      },
+      {
+        "id": "build-plate-clean",
+        "name": "Clean the build plate",
+        "category": "bed",
+        "component": "build-plate",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "off",
+        "instructions": [
+          "Clean the textured PEI plate as described in the guide.",
+          "Avoid touching the clean surface, as skin oil weakens adhesion."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/filament-acc/acc/pei-plate-clean-guide"
+      },
+      {
+        "id": "chamber-clean",
+        "name": "Clean inside the chamber",
+        "category": "enclosure",
+        "component": "chamber",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean after extended use; no interval is given"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "brush"
+        ],
+        "supplies": [
+          "isopropyl-alcohol",
+          "lint-free-cloth"
+        ],
+        "instructions": [
+          "Brush filament debris off the chamber floor.",
+          "Wipe the floor with alcohol, especially around the bases of the lead screws and shafts.",
+          "Wipe the top lining.",
+          "Pull the bottom belt by hand to lower the bed, then wipe the side fans and the walls."
+        ]
+      },
+      {
+        "id": "nozzle-clean",
+        "name": "Clean the nozzles and heater block",
+        "category": "hotend",
+        "component": "nozzle",
+        "actions": [
+          "clean"
+        ],
+        "triggers": [
+          {
+            "type": "periodic",
+            "description": "Clean regularly; no interval is given"
+          }
+        ],
+        "power": "on",
+        "tools": [
+          "heat-resistant-gloves"
+        ],
+        "supplies": [
+          "paper-towel"
+        ],
+        "instructions": [
+          "Heat the nozzle to about 250 °C from the screen.",
+          "Wearing heat-resistant gloves, remove the nozzle and wipe it with a clean paper towel.",
+          "Check the heater block is still at 250 °C, then wipe its surface."
+        ],
+        "warnings": [
+          "The nozzle and heater block are hot enough to burn. Wear heat-resistant gloves."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/x2d/maintenance/replace-hotend-and-silicone-sock"
+      },
+      {
+        "id": "filament-cutter-check",
+        "name": "Check the filament cutter blade",
+        "category": "extruder",
+        "component": "filament-cutter",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "intervals": [
+          {
+            "every": 8,
+            "every_max": 12,
+            "unit": "spool",
+            "condition": {
+              "filament": "standard"
+            }
+          },
+          {
+            "every": 6,
+            "every_max": 10,
+            "unit": "spool",
+            "condition": {
+              "filament": "abrasive"
+            }
+          }
+        ],
+        "triggers": [
+          {
+            "type": "symptom",
+            "description": "Filament is not cut cleanly, or unloads and retractions keep failing"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "hex-key"
+        ],
+        "supplies": [
+          "filament-cutter-blade"
+        ],
+        "instructions": [
+          "Check the blade for dullness or chips.",
+          "Fit a new blade if it is dull or damaged."
+        ],
+        "guide_url": "https://wiki.bambulab.com/en/x2d/maintenance/replace-filament-cutter"
+      },
+      {
+        "id": "nozzle-wiper-replace",
+        "name": "Replace the nozzle wiper",
+        "category": "hotend",
+        "component": "nozzle-wiper",
+        "actions": [
+          "inspect",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "wear",
+            "description": "The wiper is damaged or deformed"
+          }
+        ],
+        "power": "off",
+        "supplies": [
+          "nozzle-wiper"
+        ],
+        "instructions": [
+          "Check the wiper and replace it if it is damaged or deformed."
+        ]
+      },
+      {
+        "id": "live-view-camera-clean",
+        "name": "Clean the live view camera",
+        "category": "sensors",
+        "component": "live-view-camera",
+        "actions": [
+          "clean"
+        ],
+        "intervals": [
+          {
+            "every": 6,
+            "unit": "month"
+          }
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "The remote view is blurred"
+          },
+          {
+            "type": "periodic",
+            "description": "Clean more often when printing volatile filaments such as ABS; no interval is given"
+          }
+        ],
+        "power": "off",
+        "instructions": [
+          "Gently wipe the camera lens clean."
+        ]
+      },
+      {
+        "id": "carbon-filter-replace",
+        "name": "Replace the activated carbon filter",
+        "category": "filtration",
+        "component": "carbon-filter",
+        "actions": [
+          "clean",
+          "replace"
+        ],
+        "triggers": [
+          {
+            "type": "dirt",
+            "description": "The filter is heavily soiled"
+          }
+        ],
+        "power": "off",
+        "tools": [
+          "brush"
+        ],
+        "supplies": [
+          "carbon-filter"
+        ],
+        "instructions": [
+          "Release the side clip and open the filter cover.",
+          "Pull the filter out by its top and bottom handles and fit the new one.",
+          "If the cover is dirty, rinse and brush it under running water, then dry it completely."
+        ],
+        "warnings": [
+          "Moisture left on the cover can damage nearby electronics."
+        ]
+      }
+    ]
+  },
   "contributed_by": "swordlab"
 }
